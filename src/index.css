@@ -193,7 +193,7 @@ img {
   display: flex;
   align-items: center;
   gap: 1rem;
-  padding: 0.6rem max(1.25rem, calc((100vw - var(--wrap)) / 2 + 1.25rem));
+  padding: 0.6rem 1.5rem; /* full width: the menu needs more room than the page column gives */
   background: rgb(13 17 23 / 0.6);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
@@ -268,7 +268,7 @@ textarea {
   max-width: 100%;
 }
 
-@media (max-width: 1240px) {
+@media (max-width: 1400px) {
   .site-header {
     flex-wrap: wrap;
   }

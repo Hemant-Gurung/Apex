@@ -3,7 +3,7 @@ import { skus, type Sku } from './content/products'
 import { company, countries, divisions } from './content/site'
 import { Catalog, Compliance, Home, Privacy, Product, Sourcing } from './pages'
 import { CoaPreview, ContactForm, RfqForm } from './rfq'
-import { AppCtx, Banner, Dialog, Link, locales, translate, type RfqItem } from './shared'
+import { AppCtx, BASE, Banner, Dialog, Link, locales, translate, type RfqItem } from './shared'
 
 // Content editor: development only, so it is not in the production bundle.
 // WhatsApp number: VITE_WHATSAPP in .env, else company.whatsapp in site.json. Empty hides the links.
@@ -24,14 +24,14 @@ const storedCountry = () => {
 }
 
 export default function App() {
-  const path = useSyncExternalStore(subscribe, () => location.pathname)
+  const path = useSyncExternalStore(subscribe, () => location.pathname.slice(BASE.length) || '/')
   const [loc, ...route] = path.split('/').filter(Boolean)
   const localeOk = locales.includes(loc)
   const locale = localeOk ? loc : 'en'
 
   useEffect(() => {
     if (localeOk) return
-    history.replaceState(null, '', `/en${path === '/' ? '/' : path}`)
+    history.replaceState(null, '', `${BASE}/en${path === '/' ? '/' : path}`)
     dispatchEvent(new PopStateEvent('popstate'))
   }, [localeOk, path])
 
@@ -153,14 +153,14 @@ export default function App() {
       }}
     >
       {locales.map((l) => (
-        <link key={l} rel="alternate" hrefLang={l} href={`/${l}/${route.join('/')}`} />
+        <link key={l} rel="alternate" hrefLang={l} href={`${BASE}/${l}/${route.join('/')}`} />
       ))}
       <a className="skip" href="#main">
         Skip to content
       </a>
       <header className="site-header">
         <Link to="/" className="brand">
-          <img src="/logo.jpg" alt="" width="44" height="44" style={{ borderRadius: '50%' }} />
+          <img src={`${BASE}/logo.jpg`} alt="" width="44" height="44" style={{ borderRadius: '50%' }} />
           Apex Imports
         </Link>
         <button className="menu-btn" aria-expanded={menuOpen} onClick={() => setMenuPath(menuOpen ? null : path)}>
@@ -186,7 +186,7 @@ export default function App() {
           <Link to="/contact">{t('nav.contact')}</Link>
           {locales.length > 1 &&
             locales.map((l) => (
-              <a key={l} href={`/${l}/${route.join('/')}`} aria-current={l === locale || undefined}>
+              <a key={l} href={`${BASE}/${l}/${route.join('/')}`} aria-current={l === locale || undefined}>
                 {l.toUpperCase()}
               </a>
             ))}

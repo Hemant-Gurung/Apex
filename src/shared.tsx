@@ -8,6 +8,9 @@ export const locales = Object.keys(dicts).map((p) => p.slice('./i18n/'.length, -
 export const translate = (locale: string, key: string) =>
   dicts[`./i18n/${locale}.json`]?.[key] ?? dicts['./i18n/en.json'][key] ?? key
 
+// '' at a domain root, '/Apex' when built with --base=/Apex/ for GitHub Pages.
+export const BASE = import.meta.env.BASE_URL.replace(/\/$/, '')
+
 export function navigate(to: string) {
   history.pushState(null, '', to)
   dispatchEvent(new PopStateEvent('popstate'))
@@ -32,7 +35,7 @@ export const AppCtx = createContext<App>(null!)
 export const useApp = () => useContext(AppCtx)
 
 export function Link({ to, ...rest }: { to: string } & AnchorHTMLAttributes<HTMLAnchorElement>) {
-  const href = `/${useApp().locale}${to}`
+  const href = `${BASE}/${useApp().locale}${to}`
   return (
     <a
       {...rest}
@@ -52,7 +55,7 @@ export function Photo({ name, alt, ratio }: { name: string; alt: string; ratio: 
   return (
     <figure className="photo" style={{ aspectRatio: ratio }}>
       <figcaption>Photo pending: {name || 'no file name set'}</figcaption>
-      <img src={`/images/${name}`} alt={alt} loading="lazy" onError={(e) => (e.currentTarget.hidden = true)} />
+      <img src={`${BASE}/images/${name}`} alt={alt} loading="lazy" onError={(e) => (e.currentTarget.hidden = true)} />
     </figure>
   )
 }
@@ -76,7 +79,7 @@ export function Banner(p: {
         <polygon fill="#161b22" points="0,600 0,520 200,470 380,530 560,460 760,520 940,470 1140,530 1340,480 1600,530 1600,600" />
       </svg>
       <img
-        src={`/images/${p.image ?? 'apx-hero-himalayan-peaks-01.jpg'}`}
+        src={`${BASE}/images/${p.image ?? 'apx-hero-himalayan-peaks-01.jpg'}`}
         alt=""
         fetchPriority="high"
         onError={(e) => (e.currentTarget.hidden = true)}

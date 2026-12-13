@@ -1,0 +1,424 @@
+[
+  {
+    "id": "timur",
+    "code": "TIM",
+    "division": 1,
+    "name": "Timur",
+    "aka": "Nepali Sichuan pepper",
+    "latin": "Zanthoxylum armatum",
+    "origin": "Mahabharat Range and mid-Himalayan valleys, Nepal",
+    "alt": [
+      1200,
+      2500
+    ],
+    "profile": "Vibrant grapefruit-citrus, woody floral notes and an intense tingling hydroxy-alpha-sanshool sensation.",
+    "buyers": "Craft gin distilleries (botanical basket), Michelin-starred kitchens, specialty chocolate and confectionery.",
+    "packaging": "Vacuum-sealed foil bags in fibre drums",
+    "incoterms": "DDP / DAP Antwerp",
+    "unit": "kg",
+    "tiers": [
+      "Sample kit (500 g)",
+      "5–25 kg",
+      "25–100 kg",
+      "100+ kg"
+    ],
+    "range": [
+      5,
+      500
+    ],
+    "compounds": [
+      {
+        "name": "Hydroxy-alpha-sanshool",
+        "pct": 3.5,
+        "note": ""
+      }
+    ],
+    "compliance": [
+      "Essential oil composition by GC-MS (Eurofins)",
+      "Pesticide residue screening (EU EC 396/2005)",
+      "FAVV/AFSCA food safety compliance"
+    ],
+    "sensory": [
+      "Citrus",
+      "Floral",
+      "Tingling"
+    ],
+    "apps": [
+      "Distillation",
+      "Culinary"
+    ],
+    "images": [
+      "apx-timur-macro-01.jpg",
+      "apx-timur-packaging-01.webp"
+    ]
+  },
+  {
+    "id": "long-pepper",
+    "code": "LPP",
+    "division": 1,
+    "name": "Long Pepper",
+    "aka": "Pipli",
+    "latin": "Piper longum",
+    "origin": "Sub-Himalayan foothills and Terai forest interface, Nepal",
+    "alt": [
+      400,
+      1000
+    ],
+    "profile": "Complex sweet-pungent aroma with earthy chocolate notes and a high piperine content.",
+    "buyers": "Artisanal charcuterie cure formulators, spice blenders, craft amaro and vermouth distillers.",
+    "packaging": "Multi-wall moisture-proof sacks",
+    "incoterms": "DDP / DAP Brussels",
+    "unit": "kg",
+    "tiers": [
+      "Sample kit (500 g)",
+      "5–25 kg",
+      "25–100 kg",
+      "100+ kg"
+    ],
+    "range": [
+      5,
+      500
+    ],
+    "compounds": [
+      {
+        "name": "Piperine",
+        "pct": 4,
+        "note": ""
+      }
+    ],
+    "compliance": [
+      "Aflatoxin B1 and total aflatoxins (HPLC-FLD)",
+      "Heavy metals (Pb, Cd, Hg)",
+      "Phytosanitary export certificate"
+    ],
+    "sensory": [
+      "Pungent",
+      "Earthy"
+    ],
+    "apps": [
+      "Culinary",
+      "Blending",
+      "Distillation"
+    ],
+    "images": [
+      "apx-long-pepper-macro-01.jpg",
+      "apx-long-pepper-bulk-01.webp"
+    ]
+  },
+  {
+    "id": "siltimur",
+    "code": "SIL",
+    "division": 1,
+    "name": "Siltimur",
+    "aka": "Himalayan mountain pepper",
+    "latin": "Litsea cubeba",
+    "origin": "Eastern Himalayan ridge, Nepal",
+    "alt": [
+      1500,
+      2700
+    ],
+    "profile": "Intense lemongrass-citral aroma with a subtle peppery undertone. Citral (geranial + neral) above 70% of the essential oil.",
+    "buyers": "Essential oil extractors, fragrance houses, craft beverage formulators, specialty spice importers.",
+    "packaging": "Hermetically sealed aluminium drums with inner poly liner",
+    "unit": "kg",
+    "tiers": [
+      "Sample kit (250 g)",
+      "5–25 kg",
+      "25–100 kg",
+      "100+ kg"
+    ],
+    "range": [
+      5,
+      500
+    ],
+    "compounds": [],
+    "compliance": [
+      "Pesticide multi-residue screen (Primoris)",
+      "Moisture content below 10%",
+      "Microbiological safety clearance"
+    ],
+    "sensory": [
+      "Citrus",
+      "Peppery"
+    ],
+    "apps": [
+      "Distillation",
+      "Blending"
+    ],
+    "images": [
+      "apx-siltimur-berry-01.jpg",
+      "apx-siltimur-drum-01.webp"
+    ]
+  },
+  {
+    "id": "black-cardamom",
+    "code": "BCD",
+    "division": 1,
+    "name": "Black Cardamom",
+    "aka": "Badi elaichi",
+    "latin": "Amomum subulatum",
+    "origin": "Taplejung and Ilam high-altitude farms, Nepal",
+    "alt": [
+      1000,
+      2200
+    ],
+    "profile": "Deeply smoky and camphorous, rich in 1,8-cineole, hand-cured over pine wood flames.",
+    "buyers": "Dark spirit distillers (whiskey and rum infusion), savoury sauce manufacturers, gourmet culinary distributors.",
+    "packaging": "Jute bags with inner food-grade poly bags",
+    "unit": "kg",
+    "tiers": [
+      "Sample kit (500 g)",
+      "5–25 kg",
+      "25–100 kg",
+      "100+ kg"
+    ],
+    "range": [
+      5,
+      500
+    ],
+    "compounds": [],
+    "compliance": [
+      "Polycyclic aromatic hydrocarbons (PAH) within EU 2023/915 limits",
+      "Volatile oil assay"
+    ],
+    "sensory": [
+      "Smoky",
+      "Camphor"
+    ],
+    "apps": [
+      "Distillation",
+      "Culinary"
+    ],
+    "images": [
+      "apx-black-cardamom-pod-01.jpg",
+      "apx-black-cardamom-bulk-01.webp"
+    ]
+  },
+  {
+    "id": "shilajit",
+    "code": "SHI",
+    "division": 2,
+    "name": "Shilajit Resin",
+    "aka": "Himalayan mineral pitch, purified resin",
+    "latin": "",
+    "origin": "High Himalayas, Dolpa and Mustang regions, Nepal",
+    "alt": [
+      3500,
+      5000
+    ],
+    "profile": "Glossy pitch-black resin with a smoky mineral aroma, standardised to more than 50% fulvic acid and more than 84 ionic trace minerals.",
+    "buyers": "Premium supplement brand formulators, Ayurvedic wellness houses, nutraceutical developers.",
+    "packaging": "Food-grade UV-blocking glass tubs or steel drums",
+    "unit": "kg",
+    "tiers": [
+      "Sample kit (250 g)",
+      "1–5 kg",
+      "5–25 kg",
+      "25+ kg"
+    ],
+    "range": [
+      1,
+      500
+    ],
+    "compounds": [
+      {
+        "name": "Fulvic acid",
+        "pct": 50,
+        "note": ""
+      }
+    ],
+    "compliance": [
+      "Heavy metal panel by ICP-MS: Pb, Cd, Hg, As (Eurofins)",
+      "Mycotoxin test",
+      "Belgian FAVV food supplement notification readiness"
+    ],
+    "sensory": [],
+    "apps": [],
+    "images": [
+      "apx-shilajit-resin-01.jpg",
+      "apx-shilajit-jar-01.webp"
+    ]
+  },
+  {
+    "id": "mad-honey",
+    "code": "MHN",
+    "division": 2,
+    "name": "Himalayan Mad Honey",
+    "aka": "Wild cliff honey",
+    "latin": "Apis laboriosa",
+    "origin": "Annapurna and Manaslu cliff faces, Nepal",
+    "alt": [
+      2500,
+      3800
+    ],
+    "profile": "Deep reddish-amber nectar with a herbal floral throat sting. Grayanotoxin-I is quantified by HPLC on every batch.",
+    "buyers": "Apitherapy specialists, luxury wellness elixir formulators, boutique botanical spirits producers.",
+    "packaging": "Sealed stainless steel drums with food-grade inner coating",
+    "unit": "kg",
+    "tiers": [
+      "Sample kit (500 g)",
+      "5–25 kg",
+      "25–100 kg",
+      "100+ kg"
+    ],
+    "range": [
+      5,
+      500
+    ],
+    "compounds": [],
+    "compliance": [
+      "HPLC grayanotoxin quantification on every batch",
+      "HMF and diastase activity (EU Honey Directive 2001/110/EC)",
+      "Antibiotic residue-free certification"
+    ],
+    "sensory": [],
+    "apps": [],
+    "images": [
+      "apx-mad-honey-drip-01.jpg",
+      "apx-mad-honey-drum-01.webp"
+    ]
+  },
+  {
+    "id": "yarsagumba",
+    "code": "YAR",
+    "division": 2,
+    "name": "Yarsagumba",
+    "aka": "Caterpillar fungus",
+    "latin": "Ophiocordyceps sinensis",
+    "origin": "Alpine pastures of Darchula and Dolpa, Nepal",
+    "alt": [
+      3800,
+      5000
+    ],
+    "profile": "Whole intact wild specimens with an earthy mushroom umami, verified adenosine above 0.15% and measured cordycepin levels.",
+    "buyers": "Traditional Chinese Medicine distributors, luxury health houses, adaptogenic tincture formulators.",
+    "packaging": "Vacuum-sealed acrylic tamper-evident display boxes",
+    "unit": "kg",
+    "tiers": [
+      "Sample kit (100 g)",
+      "500 g",
+      "1 kg",
+      "5+ kg"
+    ],
+    "range": [
+      0.5,
+      25
+    ],
+    "compounds": [
+      {
+        "name": "Adenosine",
+        "pct": 0.15,
+        "note": ""
+      }
+    ],
+    "compliance": [
+      "CITES Appendix II export permits",
+      "Nepal Ministry of Forests harvest clearance",
+      "Species identification by DNA barcoding (Eurofins)",
+      "Heavy metal and radiation screening"
+    ],
+    "sensory": [],
+    "apps": [],
+    "images": [
+      "apx-yarsagumba-specimen-01.jpg",
+      "apx-yarsagumba-display-01.webp"
+    ]
+  },
+  {
+    "id": "seabuckthorn-oil",
+    "code": "SBO",
+    "division": 2,
+    "name": "Seabuckthorn Berry Oil",
+    "aka": "High-altitude cold-pressed oil",
+    "latin": "Hippophae rhamnoides",
+    "origin": "Upper Mustang and Manang valleys, Nepal",
+    "alt": [
+      2800,
+      3600
+    ],
+    "profile": "Rich in omega-7 (palmitoleic acid above 30%), with omega-3, 6 and 9, natural carotenoids and vitamin E.",
+    "buyers": "Nutricosmetics and luxury skincare formulators, softgel manufacturers, functional food and beverage producers.",
+    "packaging": "Nitrogen-flushed aluminium containers or dark glass carboys",
+    "unit": "L",
+    "tiers": [
+      "Sample kit (250 ml)",
+      "5 L",
+      "25 L",
+      "100+ L"
+    ],
+    "range": [
+      5,
+      500
+    ],
+    "compounds": [
+      {
+        "name": "Omega-7 palmitoleic acid",
+        "pct": 30,
+        "note": "share of total fatty acids, approximate by volume"
+      }
+    ],
+    "compliance": [
+      "Fatty acid profile by GC-FID",
+      "Peroxide and anisidine oxidation test (Primoris)",
+      "EU CPNP cosmetic registry and food supplement traceability"
+    ],
+    "sensory": [],
+    "apps": [],
+    "images": [
+      "apx-seabuckthorn-oil-01.jpg",
+      "apx-seabuckthorn-carboy-01.webp"
+    ]
+  },
+  {
+    "id": "cordyceps-militaris",
+    "code": "CMX",
+    "division": 2,
+    "name": "Cordyceps Militaris Extract",
+    "aka": "Standardised fruiting body dual-extract",
+    "latin": "Cordyceps militaris",
+    "origin": "Controlled high-altitude cultivation, Kathmandu Valley, Nepal",
+    "alt": [
+      1400,
+      1400
+    ],
+    "profile": "Fruiting body dual-extract standardised to more than 30% beta-D-glucans and more than 1.0% cordycepin, with adenosine.",
+    "buyers": "Sports nutrition capsule brands, functional drink formulators, adaptogenic coffee blenders.",
+    "packaging": "Double-bagged foil pouch inside fibre drum",
+    "unit": "kg",
+    "tiers": [
+      "Sample kit (250 g)",
+      "1–5 kg",
+      "5–25 kg",
+      "25+ kg"
+    ],
+    "range": [
+      1,
+      500
+    ],
+    "compounds": [
+      {
+        "name": "Beta-D-glucans",
+        "pct": 30,
+        "note": ""
+      },
+      {
+        "name": "Cordycepin",
+        "pct": 1,
+        "note": ""
+      }
+    ],
+    "compliance": [
+      "HPLC cordycepin quantification",
+      "Heavy metals and PAH",
+      "Microbiological pathogen test",
+      "EU Novel Food cultivar fruiting body compliance",
+      "FAVV notification"
+    ],
+    "sensory": [],
+    "apps": [],
+    "images": [
+      "apx-cordyceps-militaris-01.jpg",
+      "apx-cordyceps-extract-powder-01.webp"
+    ]
+  }
+]

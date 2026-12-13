@@ -1,0 +1,180 @@
+{
+  "company": {
+    "name": "Apex Imports BV",
+    "kbo": "to be confirmed",
+    "vat": "to be confirmed",
+    "address": "to be confirmed, Belgium",
+    "whatsapp": "",
+    "email": "info@example.com"
+  },
+  "divisions": {
+    "1": {
+      "path": "/culinary",
+      "numeral": "Division I",
+      "title": "Culinary Botanicals & Spices",
+      "angle": "Untamed flavours, certified purity. Direct from the high-altitude valleys of the Himalayas to the finest kitchens and distilleries in Europe."
+    },
+    "2": {
+      "path": "/wellness",
+      "numeral": "Division II",
+      "title": "Rare Health & Wellness",
+      "angle": "The crown jewels of Himalayan pharmacognosy. Rare, potent and ethically harvested bio-compounds for the next generation of wellness innovation."
+    }
+  },
+  "countries": [
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "regulator": "FAVV/AFSCA"
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "regulator": "BfR"
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "regulator": "DGCCRF"
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "regulator": "NVWA"
+    },
+    {
+      "code": "EU",
+      "name": "Other EU country",
+      "regulator": "EFSA"
+    }
+  ],
+  "businessTypes": [
+    "Distillery",
+    "HoReCa / Chef",
+    "Supplement formulator",
+    "Distributor",
+    "Retailer"
+  ],
+  "documents": [
+    "COA",
+    "MSDS",
+    "Phytosanitary certificate",
+    "Destination-country lab report"
+  ],
+  "home": {
+    "title": "From 400 to 5,000 metres: nine Himalayan botanicals for European producers",
+    "intro": "Apex Imports supplies kitchens, distilleries and supplement formulators across Europe with spices and rare bio-compounds sourced directly in Nepal. Every batch is tested by an accredited European laboratory before release.",
+    "secondaryCta": "See how batches are tested",
+    "elevationTitle": "Where each product grows",
+    "elevationIntro": "Altitude shapes aroma and potency. Each product is harvested within a defined band of the Nepali Himalaya; select one to see its specification.",
+    "values": [
+      {
+        "title": "Sourced directly in Nepal",
+        "text": "We buy from harvesting communities and farms ourselves, so each lot can be traced to its valley and season."
+      },
+      {
+        "title": "Tested in accredited European labs",
+        "text": "Eurofins and Primoris screen for pesticides, heavy metals, mycotoxins and microbiological safety."
+      },
+      {
+        "title": "Delivered duty paid in Belgium",
+        "text": "Shipments arrive DDP or DAP at Antwerp and Brussels, with onward delivery across Europe."
+      },
+      {
+        "title": "A certificate for every batch",
+        "text": "Each lot number has its own certificate of analysis, prepared for the authority in your country."
+      }
+    ],
+    "standardsTitle": "Tested and documented against",
+    "standards": [
+      "Eurofins",
+      "Primoris",
+      "FAVV / AFSCA",
+      "EU EC 396/2005 pesticide residues",
+      "EU 2023/915 contaminants",
+      "EU Honey Directive 2001/110/EC"
+    ],
+    "quoteTitle": "Tell us what you need and where it ships",
+    "quoteText": "Quotes are prepared by our European wholesale desk for registered businesses. Sample kits are available for every product."
+  },
+  "compliance": {
+    "title": "Compliance and lab testing",
+    "intro": "European buyers should not have to take an importer on trust. This is what we test, who tests it, and how to check a batch yourself.",
+    "tests": [
+      {
+        "title": "Pesticide residues",
+        "text": "Multi-residue screening against the maximum residue levels of Regulation (EC) 396/2005.",
+        "lab": "Primoris, Eurofins"
+      },
+      {
+        "title": "Heavy metals",
+        "text": "Lead, cadmium, mercury and arsenic by ICP-MS.",
+        "lab": "Eurofins"
+      },
+      {
+        "title": "Mycotoxins",
+        "text": "Aflatoxin B1 and total aflatoxins by HPLC-FLD.",
+        "lab": "Eurofins"
+      },
+      {
+        "title": "Microbiological safety",
+        "text": "Pathogen testing and moisture control on every lot before release.",
+        "lab": "Primoris"
+      }
+    ],
+    "workflowTitle": "From harvest lot to released batch",
+    "workflow": [
+      {
+        "title": "Harvest lot",
+        "text": "Each harvest is recorded by region, altitude band and season, and given a lot number."
+      },
+      {
+        "title": "Export clearance",
+        "text": "Phytosanitary certificate and, where required, harvest and export permits are issued in Nepal."
+      },
+      {
+        "title": "European lab testing",
+        "text": "Samples from the lot go to Eurofins or Primoris for the panel that applies to the product."
+      },
+      {
+        "title": "Import into Belgium",
+        "text": "The shipment is declared under EU import rules and FAVV/AFSCA requirements."
+      },
+      {
+        "title": "Batch release",
+        "text": "The batch ships with its certificate of analysis, matched to the lot number on the packaging."
+      }
+    ],
+    "countryTitle": "Lab reports for your country",
+    "countryIntro": "Reports are prepared against the requirements of the authority in the destination country. Choose yours; the choice applies across the site.",
+    "lookupTitle": "Check a batch number",
+    "lookupIntro": "Enter the lot number printed on the packaging to preview its certificate.",
+    "repoTitle": "Sample certificates"
+  },
+  "sourcing": {
+    "title": "Sourcing in Nepal",
+    "intro": "Everything we sell is harvested or cultivated in Nepal, between the Terai foothills at 400 metres and alpine pastures at 5,000 metres.",
+    "sections": [
+      {
+        "title": "Harvesting at altitude",
+        "text": "Wild products such as Yarsagumba, Shilajit and cliff honey are collected in short seasonal windows under harvest clearances issued in Nepal. Cultivated spices come from high-altitude farms in Taplejung, Ilam and the mid-Himalayan valleys."
+      },
+      {
+        "title": "Working with communities",
+        "text": "We buy directly from harvesting communities and farms, on agreed terms, so that the people who do the work are the ones who are paid for it."
+      },
+      {
+        "title": "A supply chain you can inspect",
+        "text": "Each lot keeps one number from the valley to your warehouse. That number links to its export documents and its European laboratory certificate."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy and cookies",
+    "paragraphs": [
+      "This site sets no tracking or advertising cookies. Your destination-country choice is stored in your own browser so that it is remembered on your next visit.",
+      "When you send a quote request or ask for a certificate, the details you enter are sent to the Apex Imports wholesale desk and used only to answer that request.",
+      "The full privacy policy, including how to access or erase your data under the GDPR, will be published here before launch."
+    ]
+  }
+}

@@ -45,6 +45,17 @@ export default function App() {
     }
   }
   const country = countries.find((c) => c.code === countryCode) ?? countries[0]
+  const [theme, setTheme] = useState(() => document.documentElement.dataset.theme ?? 'dark')
+  const toggleTheme = () => {
+    const next = theme === 'dark' ? 'light' : 'dark'
+    document.documentElement.dataset.theme = next
+    setTheme(next)
+    try {
+      localStorage.setItem('apx-theme', next)
+    } catch {
+      /* private mode: the choice just lasts for this visit */
+    }
+  }
   const [rfq, setRfqState] = useState<Record<string, RfqItem>>({})
   const [rfqOpen, setRfqOpen] = useState(false)
   const [coa, setCoa] = useState<{ sku: Sku; batch?: string } | null>(null)
@@ -190,6 +201,9 @@ export default function App() {
                 {l.toUpperCase()}
               </a>
             ))}
+          <button className="theme-btn" onClick={toggleTheme} aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}>
+            {theme === 'dark' ? '☀︎ Light' : '☾ Dark'}
+          </button>
         </nav>
         <label className="country">
           <span className="sr-only">{t('country.label')}</span>

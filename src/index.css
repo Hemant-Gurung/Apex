@@ -1,4 +1,6 @@
-:root {
+:root,
+.banner {
+  /* Dark palette (default). Photo banners keep it in light mode: their text sits on a dark photo. */
   --bg: #0d1117;
   --panel: #1a1d24;
   --line: #2c313b;
@@ -8,6 +10,24 @@
   --text: #ece6d8;
   --muted: #aaa494;
   --error: #ff9d8a;
+  --header-bg: rgb(13 17 23 / 0.6);
+  --photo-bg: radial-gradient(circle at 30% 20%, #2a2f3a, #14181f 70%);
+}
+:root[data-theme='light'] {
+  --bg: #f7f4ec;
+  --panel: #fff;
+  --line: #d9d3c3;
+  --gold: #8a6a0a; /* darkened so headings and buttons keep contrast on a light page */
+  --gold-light: #7a5c00;
+  --amber: #a85a10;
+  --text: #1d2129;
+  --muted: #5c5a52;
+  --error: #b3261e;
+  --header-bg: rgb(247 244 236 / 0.88);
+  --photo-bg: radial-gradient(circle at 30% 20%, #fff, #e6e0d0 70%);
+  color-scheme: light;
+}
+:root {
   /* System faces only: no third-party font requests (GDPR). */
   --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
   --sans: system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
@@ -194,7 +214,7 @@ img {
   align-items: center;
   gap: 1rem;
   padding: 0.6rem 1.5rem; /* full width: the menu needs more room than the page column gives */
-  background: rgb(13 17 23 / 0.6);
+  background: var(--header-bg);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
 }
@@ -246,6 +266,20 @@ img {
   display: block;
   padding: 0.3rem 0;
 }
+.theme-btn {
+  font: inherit;
+  line-height: 1;
+  color: var(--text);
+  background: none;
+  border: 1px solid var(--line);
+  padding: 0.45rem 0.6rem;
+  border-radius: 2px;
+  cursor: pointer;
+}
+.theme-btn:hover {
+  color: var(--gold-light);
+  border-color: var(--gold);
+}
 .menu-btn {
   display: none;
   margin-left: auto;
@@ -268,7 +302,7 @@ textarea {
   max-width: 100%;
 }
 
-@media (max-width: 1400px) {
+@media (max-width: 1460px) {
   .site-header {
     flex-wrap: wrap;
   }
@@ -315,6 +349,7 @@ textarea {
   overflow: hidden;
   padding-top: 6rem;
   background: linear-gradient(#141922, var(--bg));
+  color: var(--text);
 }
 .banner.tall {
   min-height: min(88vh, 820px);
@@ -542,7 +577,7 @@ section > .two-col {
   position: relative;
   margin: 0;
   overflow: hidden;
-  background: radial-gradient(circle at 30% 20%, #2a2f3a, #14181f 70%);
+  background: var(--photo-bg);
   border: 1px solid var(--line);
 }
 .photo figcaption {

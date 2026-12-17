@@ -10,6 +10,12 @@
       content="Apex Imports supplies European kitchens, distilleries and supplement formulators with Himalayan spices and rare bio-compounds sourced directly in Nepal and tested by accredited European laboratories."
     />
     <title>Apex Imports</title>
+    <script>
+      // Apply the saved theme before first paint so a light-mode visitor never sees a dark flash.
+      try {
+        if (localStorage.getItem('apx-theme') === 'light') document.documentElement.dataset.theme = 'light'
+      } catch {}
+    </script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",

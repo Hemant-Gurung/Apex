@@ -1,15 +1,10 @@
 import { createContext, useContext, useEffect, useRef, type AnchorHTMLAttributes, type ReactNode } from 'react'
 import type { Sku } from './content/products'
-import type { Country } from './content/site'
+import { company, type Country } from './content/site'
 
-// Drop nl.json / fr.json / de.json next to en.json and the locale goes live at /nl/, /fr/, /de/.
-const dicts = import.meta.glob<Record<string, string>>('./i18n/*.json', { eager: true, import: 'default' })
-export const locales = Object.keys(dicts).map((p) => p.slice('./i18n/'.length, -'.json'.length))
-export const translate = (locale: string, key: string) =>
-  dicts[`./i18n/${locale}.json`]?.[key] ?? dicts['./i18n/en.json'][key] ?? key
+import { BASE, t } from './locale'
 
-// '' at a domain root, '/Apex' when built with --base=/Apex/ for GitHub Pages.
-export const BASE = import.meta.env.BASE_URL.replace(/\/$/, '')
+export { BASE, locale, locales, t } from './locale'
 
 export function navigate(to: string) {
   history.pushState(null, '', to)
@@ -21,7 +16,7 @@ export type RfqItem = { qty?: number; tier?: string }
 
 type App = {
   locale: string
-  t: (key: string) => string
+  t: typeof t
   country: Country
   setCountry: (code: string) => void
   rfq: Record<string, RfqItem>
@@ -55,7 +50,13 @@ export function Photo({ name, alt, ratio }: { name: string; alt: string; ratio: 
   return (
     <figure className="photo" style={{ aspectRatio: ratio }}>
       <figcaption>Photo pending: {name || 'no file name set'}</figcaption>
-      <img src={`${BASE}/images/${name}`} alt={alt} loading="lazy" onError={(e) => (e.currentTarget.hidden = true)} />
+      <img
+        src={`${BASE}/images/${name}`}
+        alt={alt}
+        loading="lazy"
+        // In development the frame stays and names the missing file; on the live site it is dropped.
+        onError={(e) => ((import.meta.env.DEV ? e.currentTarget : e.currentTarget.parentElement!).hidden = true)}
+      />
     </figure>
   )
 }
@@ -64,12 +65,12 @@ export function Photo({ name, alt, ratio }: { name: string; alt: string; ratio: 
 // The drawn ridge line shows until the client's banner photo is in public/images/.
 export function Banner(p: {
   title: string
+  eyebrow?: string
   crumbs?: { label: string; to?: string }[]
   image?: string
   tall?: boolean
   children?: ReactNode
 }) {
-  const { t } = useApp()
   return (
     <header className={p.tall ? 'banner tall' : 'banner'}>
       <svg viewBox="0 0 1600 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
@@ -86,6 +87,7 @@ export function Banner(p: {
       />
       <div className="wrap banner-inner">
         <div>
+          {p.eyebrow && <p className="eyebrow">{p.eyebrow}</p>}
           <h1>{p.title}</h1>
           {p.children}
         </div>
@@ -128,7 +130,7 @@ export function Dialog(p: { open: boolean; onClose: () => void; className: strin
       {p.open && (
         <>
           <button className="close" onClick={p.onClose}>
-            Close
+            {t('Close')}
           </button>
           {p.children}
         </>
@@ -137,11 +139,27 @@ export function Dialog(p: { open: boolean; onClose: () => void; className: strin
   )
 }
 
+const lines = (v: unknown, pre = ''): string[] =>
+  v && typeof v === 'object'
+    ? Object.entries(v).flatMap(([k, x]) => lines(x, pre ? `${pre}.${k}` : k))
+    : v === '' || v == null
+      ? []
+      : [`${pre}: ${v}`]
+
+/** The request as a ready-to-send email to the company address. */
+export const mailtoFor = (payload: unknown) =>
+  `mailto:${company.email}?subject=${encodeURIComponent(t('Apex Imports website enquiry'))}&body=${encodeURIComponent(lines(payload).join('\n'))}`
+
 export async function send(payload: unknown) {
   // ponytail: posts straight to the CRM webhook. Turnstile, VIES lookup and the receipt emails
   // need a server endpoint (secret keys, CORS); point this at it when it exists.
   const url = import.meta.env.VITE_RFQ_WEBHOOK
-  if (!url) return 'unconfigured' as const
+  if (!url) {
+    // ponytail: no form endpoint yet, so the request opens in the buyer's own email app, ready to send.
+    // Set VITE_RFQ_WEBHOOK (CRM or form service) to send from the page instead.
+    location.href = mailtoFor(payload)
+    return 'unconfigured' as const
+  }
   try {
     const r = await fetch(url, {
       method: 'POST',

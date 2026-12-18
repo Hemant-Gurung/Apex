@@ -1,0 +1,432 @@
+{
+  "site": {
+    "company": {
+      "legalForm": "Entreprise individuelle (eenmanszaak)"
+    },
+    "divisions": {
+      "1": {
+        "numeral": "Division I",
+        "title": "Plantes culinaires & épices",
+        "angle": "Des saveurs indomptées, une pureté certifiée. En direct des hautes vallées de l'Himalaya vers les meilleures cuisines et distilleries d'Europe."
+      },
+      "2": {
+        "numeral": "Division II",
+        "title": "Santé & bien-être rares",
+        "angle": "Les joyaux de la pharmacognosie himalayenne. Des composés bioactifs rares, puissants et récoltés de manière éthique pour la prochaine génération d'innovations bien-être."
+      }
+    },
+    "countries": [
+      {
+        "name": "Belgique"
+      },
+      {
+        "name": "Allemagne"
+      },
+      {
+        "name": "France"
+      },
+      {
+        "name": "Pays-Bas"
+      },
+      {
+        "name": "Autre pays de l'UE"
+      }
+    ],
+    "businessTypes": [
+      "Distillerie",
+      "HoReCa / Chef",
+      "Formulateur de compléments alimentaires",
+      "Distributeur",
+      "Détaillant"
+    ],
+    "documents": [
+      "COA",
+      "MSDS",
+      "Certificat phytosanitaire",
+      "Rapport d'analyse pour le pays de destination"
+    ],
+    "home": {
+      "eyebrow": "Vente en gros B2B · Bruges, Belgique",
+      "title": "Plantes et épices népalaises de haute altitude pour les acheteurs B2B européens",
+      "intro": "Apex Imports fournit les distilleries artisanales, les professionnels de la gastronomie et les formulateurs bien-être dans toute l'Europe, en s'approvisionnant directement au Népal. Chaque lot est analysé par un laboratoire européen accrédité (Primoris / Eurofins) et expédié avec son propre certificat d'analyse.",
+      "featured": {
+        "eyebrow": "En stock en Belgique",
+        "title": "Poivre Timur de récolte sauvage",
+        "text": "Notre premier lot est à Bruges, prêt pour l'échantillonnage et les essais B2B : arôme vif de pamplemousse et d'agrumes, avec la finale picotante de sanshool que recherchent distillateurs et chefs. Demandez un kit d'échantillons et le certificat d'analyse du lot.",
+        "cta": "Demander un échantillon de Timur",
+        "secondary": "Voir la spécification"
+      },
+      "secondaryCta": "Voir comment les lots sont analysés",
+      "elevationTitle": "Où pousse chaque produit",
+      "elevationIntro": "L'altitude façonne l'arôme et la puissance. Chaque produit est récolté dans une tranche d'altitude définie de l'Himalaya népalais ; sélectionnez-en un pour consulter sa spécification.",
+      "values": [
+        {
+          "title": "Approvisionnement direct au Népal",
+          "text": "Nous achetons nous-mêmes auprès des communautés de récoltants et des exploitations, de sorte que chaque lot peut être retracé jusqu'à sa vallée et sa saison."
+        },
+        {
+          "title": "Analysé par des laboratoires européens accrédités",
+          "text": "Eurofins et Primoris recherchent les pesticides, les métaux lourds et les mycotoxines, et contrôlent la sécurité microbiologique."
+        },
+        {
+          "title": "Livré droits acquittés depuis la Belgique",
+          "text": "Les expéditions arrivent en DDP ou DAP à Anvers et Bruxelles, puis sont acheminées depuis Bruges dans toute l'Europe."
+        },
+        {
+          "title": "Un certificat pour chaque lot",
+          "text": "Chaque numéro de lot dispose de son propre certificat d'analyse, établi pour l'autorité de votre pays."
+        }
+      ],
+      "standardsTitle": "Analysé et documenté selon",
+      "standards": [
+        "Eurofins",
+        "Primoris",
+        "FAVV / AFSCA",
+        "Résidus de pesticides – Règlement (CE) 396/2005",
+        "Contaminants – Règlement (UE) 2023/915",
+        "Directive miel 2001/110/CE"
+      ],
+      "quoteTitle": "Indiquez-nous vos besoins et la destination",
+      "quoteText": "Les devis sont établis à Bruges pour les entreprises enregistrées. Les échantillons de Timur partent dès maintenant de Belgique ; les autres produits font l'objet d'un approvisionnement à terme, sur commande."
+    },
+    "compliance": {
+      "title": "Conformité et analyses de laboratoire",
+      "intro": "Les acheteurs européens ne devraient pas avoir à croire un importateur sur parole. Voici ce que nous analysons, qui réalise les analyses et comment vérifier un lot vous-même.",
+      "tests": [
+        {
+          "title": "Résidus de pesticides",
+          "text": "Recherche multirésidus au regard des limites maximales de résidus du règlement (CE) 396/2005.",
+          "lab": "Primoris, Eurofins"
+        },
+        {
+          "title": "Métaux lourds",
+          "text": "Plomb, cadmium, mercure et arsenic par ICP-MS.",
+          "lab": "Eurofins"
+        },
+        {
+          "title": "Mycotoxines",
+          "text": "Aflatoxine B1 et aflatoxines totales par HPLC-FLD.",
+          "lab": "Eurofins"
+        },
+        {
+          "title": "Sécurité microbiologique",
+          "text": "Recherche de pathogènes et contrôle de l'humidité sur chaque lot avant libération.",
+          "lab": "Primoris"
+        }
+      ],
+      "workflowTitle": "Du lot de récolte au lot libéré",
+      "workflow": [
+        {
+          "title": "Lot de récolte",
+          "text": "Chaque récolte est enregistrée par région, tranche d'altitude et saison, et reçoit un numéro de lot."
+        },
+        {
+          "title": "Formalités d'exportation",
+          "text": "Le certificat phytosanitaire et, le cas échéant, les permis de récolte et d'exportation sont délivrés au Népal."
+        },
+        {
+          "title": "Analyses en laboratoire européen",
+          "text": "Des échantillons du lot sont envoyés à Eurofins ou Primoris pour la série d'analyses applicable au produit."
+        },
+        {
+          "title": "Importation en Belgique",
+          "text": "L'expédition est déclarée conformément aux règles d'importation de l'UE et aux exigences de la FAVV/AFSCA."
+        },
+        {
+          "title": "Libération du lot",
+          "text": "Le lot est expédié avec son certificat d'analyse, correspondant au numéro de lot figurant sur l'emballage."
+        }
+      ],
+      "countryTitle": "Rapports d'analyse pour votre pays",
+      "countryIntro": "Les rapports sont établis selon les exigences de l'autorité du pays de destination. Choisissez le vôtre ; ce choix s'applique à l'ensemble du site.",
+      "lookupTitle": "Vérifier un numéro de lot",
+      "lookupIntro": "Saisissez le numéro de lot imprimé sur l'emballage pour afficher un aperçu de son certificat.",
+      "repoTitle": "Spécimens de certificats"
+    },
+    "sourcing": {
+      "title": "Approvisionnement au Népal",
+      "intro": "Tout ce que nous vendons est récolté ou cultivé au Népal, entre les contreforts du Teraï à 400 mètres et les alpages à 5 000 mètres.",
+      "sections": [
+        {
+          "title": "Récolte en altitude",
+          "text": "Les produits sauvages tels que le Yarsagumba, le Shilajit et le miel de falaise sont collectés durant de courtes fenêtres saisonnières, sous couvert d'autorisations de récolte délivrées au Népal. Les épices cultivées proviennent d'exploitations de haute altitude à Taplejung, à Ilam et dans les vallées du moyen Himalaya."
+        },
+        {
+          "title": "Travailler avec les communautés",
+          "text": "Nous achetons directement auprès des communautés de récoltants et des exploitations, à des conditions convenues, afin que ceux qui font le travail soient ceux qui sont payés pour celui-ci."
+        },
+        {
+          "title": "Une chaîne d'approvisionnement que vous pouvez contrôler",
+          "text": "Chaque lot conserve un seul numéro, de la vallée à votre entrepôt. Ce numéro renvoie à ses documents d'exportation et à son certificat de laboratoire européen."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Confidentialité et cookies",
+      "paragraphs": [
+        "Ce site ne dépose aucun cookie de suivi ni de publicité. Vos choix de pays de destination et de mode clair/sombre sont enregistrés dans votre propre navigateur afin d'être mémorisés lors de votre prochaine visite.",
+        "Lorsque vous envoyez une demande de devis, un message de contact ou une demande de certificat, les informations que vous saisissez sont transmises à Apex Imports et utilisées uniquement pour répondre à cette demande. Elles ne sont ni vendues ni partagées à des fins de marketing.",
+        "Le responsable du traitement est Apex Imports (entreprise individuelle d'Aanand Patel), Maria van Bourgondiëlaan 17/1, 8000 Bruges, Belgique, numéro d'entreprise BE1045.064.241.",
+        "En vertu du RGPD, vous pouvez demander à consulter, rectifier ou effacer les données que nous détenons à votre sujet, ou vous opposer à leur utilisation, en écrivant à info@apeximports.be. Vous avez également le droit d'introduire une réclamation auprès de l'Autorité de protection des données belge (gegevensbeschermingsautoriteit.be)."
+      ]
+    }
+  },
+  "products": {
+    "timur": {
+      "name": "Timur",
+      "aka": "Poivre du Sichuan népalais",
+      "origin": "Chaîne du Mahabharat et vallées du moyen Himalaya, Népal",
+      "profile": "Notes vives de pamplemousse et d'agrumes, notes boisées et florales, et intense sensation de picotement due à l'hydroxy-alpha-sanshool.",
+      "buyers": "Distilleries de gin artisanal (panier de botaniques), cuisines étoilées Michelin, chocolaterie et confiserie de spécialité.",
+      "packaging": "Sachets aluminium scellés sous vide, en fûts fibre",
+      "tiers": [
+        "Kit d'échantillons (500 g)",
+        "5–25 kg",
+        "25–100 kg",
+        "100+ kg"
+      ],
+      "compliance": [
+        "Composition de l'huile essentielle par GC-MS (Eurofins)",
+        "Recherche de résidus de pesticides (règlement (CE) 396/2005)",
+        "Conformité aux exigences de sécurité alimentaire FAVV/AFSCA"
+      ],
+      "sensory": [
+        "Agrumes",
+        "Floral",
+        "Picotant"
+      ],
+      "apps": [
+        "Distillation",
+        "Cuisine"
+      ],
+      "incoterms": "DDP / DAP Anvers",
+      "compounds": [
+        {
+          "name": "Hydroxy-alpha-sanshool"
+        }
+      ]
+    },
+    "long-pepper": {
+      "name": "Poivre long",
+      "aka": "Pipli",
+      "origin": "Contreforts subhimalayens et lisière forestière du Teraï, Népal",
+      "profile": "Arôme complexe, doux et piquant, aux notes terreuses de chocolat, avec une teneur élevée en pipérine.",
+      "buyers": "Formulateurs de salaisons pour charcuterie artisanale, assembleurs d'épices, distillateurs d'amaro et de vermouth artisanaux.",
+      "packaging": "Sacs multiparois étanches à l'humidité",
+      "tiers": [
+        "Kit d'échantillons (500 g)",
+        "5–25 kg",
+        "25–100 kg",
+        "100+ kg"
+      ],
+      "compliance": [
+        "Aflatoxine B1 et aflatoxines totales (HPLC-FLD)",
+        "Métaux lourds (Pb, Cd, Hg)",
+        "Certificat phytosanitaire d'exportation"
+      ],
+      "sensory": [
+        "Piquant",
+        "Terreux"
+      ],
+      "apps": [
+        "Cuisine",
+        "Assemblage",
+        "Distillation"
+      ],
+      "incoterms": "DDP / DAP Bruxelles",
+      "compounds": [
+        {
+          "name": "Pipérine"
+        }
+      ]
+    },
+    "siltimur": {
+      "name": "Siltimur",
+      "aka": "Poivre de montagne de l'Himalaya",
+      "origin": "Crête de l'Himalaya oriental, Népal",
+      "profile": "Arôme intense de citronnelle et de citral, avec une subtile note de fond poivrée. Citral (géranial + néral) supérieur à 70 % de l'huile essentielle.",
+      "buyers": "Extracteurs d'huiles essentielles, maisons de parfum, formulateurs de boissons artisanales, importateurs d'épices de spécialité.",
+      "packaging": "Fûts en aluminium hermétiquement scellés, avec doublure intérieure en polyéthylène",
+      "tiers": [
+        "Kit d'échantillons (250 g)",
+        "5–25 kg",
+        "25–100 kg",
+        "100+ kg"
+      ],
+      "compliance": [
+        "Recherche multirésidus de pesticides (Primoris)",
+        "Teneur en humidité inférieure à 10 %",
+        "Validation de la sécurité microbiologique"
+      ],
+      "sensory": [
+        "Agrumes",
+        "Poivré"
+      ],
+      "apps": [
+        "Distillation",
+        "Assemblage"
+      ],
+      "compounds": []
+    },
+    "black-cardamom": {
+      "name": "Cardamome noire",
+      "aka": "Badi elaichi",
+      "origin": "Exploitations de haute altitude de Taplejung et d'Ilam, Népal",
+      "profile": "Profondément fumée et camphrée, riche en 1,8-cinéole, séchée à la main au-dessus de flammes de bois de pin.",
+      "buyers": "Distillateurs de spiritueux bruns (infusion de whisky et de rhum), fabricants de sauces salées, distributeurs de produits gastronomiques.",
+      "packaging": "Sacs de jute avec sacs intérieurs en polyéthylène de qualité alimentaire",
+      "tiers": [
+        "Kit d'échantillons (500 g)",
+        "5–25 kg",
+        "25–100 kg",
+        "100+ kg"
+      ],
+      "compliance": [
+        "Hydrocarbures aromatiques polycycliques (HAP) dans les limites du règlement (UE) 2023/915",
+        "Dosage des huiles volatiles"
+      ],
+      "sensory": [
+        "Fumé",
+        "Camphré"
+      ],
+      "apps": [
+        "Distillation",
+        "Cuisine"
+      ],
+      "compounds": []
+    },
+    "shilajit": {
+      "name": "Résine de Shilajit",
+      "aka": "Bitume minéral de l'Himalaya, résine purifiée",
+      "origin": "Haut Himalaya, régions du Dolpa et du Mustang, Népal",
+      "profile": "Résine brillante d'un noir de poix, à l'arôme minéral fumé, standardisée à plus de 50 % d'acide fulvique et à plus de 84 oligo-éléments ioniques.",
+      "buyers": "Formulateurs de marques de compléments alimentaires haut de gamme, maisons de bien-être ayurvédique, développeurs de nutraceutiques.",
+      "packaging": "Pots en verre anti-UV de qualité alimentaire ou fûts en acier",
+      "tiers": [
+        "Kit d'échantillons (250 g)",
+        "1–5 kg",
+        "5–25 kg",
+        "25+ kg"
+      ],
+      "compliance": [
+        "Série d'analyses des métaux lourds par ICP-MS : Pb, Cd, Hg, As (Eurofins)",
+        "Analyse des mycotoxines",
+        "Dossier prêt pour la notification de complément alimentaire auprès de la FAVV belge"
+      ],
+      "sensory": [],
+      "apps": [],
+      "compounds": [
+        {
+          "name": "Acide fulvique"
+        }
+      ]
+    },
+    "mad-honey": {
+      "name": "Miel fou de l'Himalaya",
+      "aka": "Miel sauvage de falaise",
+      "origin": "Falaises de l'Annapurna et du Manaslu, Népal",
+      "profile": "Nectar d'un ambre rougeâtre profond, aux notes herbacées et florales, avec un picotement en gorge. La grayanotoxine I est quantifiée par HPLC sur chaque lot.",
+      "buyers": "Spécialistes de l'apithérapie, formulateurs d'élixirs bien-être de luxe, producteurs de spiritueux botaniques de niche.",
+      "packaging": "Fûts en acier inoxydable scellés, avec revêtement intérieur de qualité alimentaire",
+      "tiers": [
+        "Kit d'échantillons (500 g)",
+        "5–25 kg",
+        "25–100 kg",
+        "100+ kg"
+      ],
+      "compliance": [
+        "Quantification de la grayanotoxine par HPLC sur chaque lot",
+        "HMF et activité diastasique (directive miel 2001/110/CE)",
+        "Certification d'absence de résidus d'antibiotiques"
+      ],
+      "sensory": [],
+      "apps": [],
+      "compounds": []
+    },
+    "yarsagumba": {
+      "name": "Yarsagumba",
+      "aka": "Champignon-chenille",
+      "origin": "Alpages du Darchula et du Dolpa, Népal",
+      "profile": "Spécimens sauvages entiers et intacts, à l'umami terreux de champignon, avec une teneur en adénosine vérifiée supérieure à 0,15 % et des taux de cordycépine mesurés.",
+      "buyers": "Distributeurs de médecine traditionnelle chinoise, maisons de santé de luxe, formulateurs de teintures adaptogènes.",
+      "packaging": "Coffrets de présentation en acrylique, scellés sous vide et à témoin d'effraction",
+      "tiers": [
+        "Kit d'échantillons (100 g)",
+        "500 g",
+        "1 kg",
+        "5+ kg"
+      ],
+      "compliance": [
+        "Permis d'exportation CITES Annexe II",
+        "Autorisation de récolte du ministère des Forêts du Népal",
+        "Identification de l'espèce par code-barres ADN (Eurofins)",
+        "Recherche de métaux lourds et contrôle de la radioactivité"
+      ],
+      "sensory": [],
+      "apps": [],
+      "compounds": [
+        {
+          "name": "Adénosine"
+        }
+      ]
+    },
+    "seabuckthorn-oil": {
+      "name": "Huile de baies d'argousier",
+      "aka": "Huile de haute altitude pressée à froid",
+      "origin": "Vallées du Haut-Mustang et de Manang, Népal",
+      "profile": "Riche en oméga-7 (acide palmitoléique supérieur à 30 %), avec des oméga-3, 6 et 9, des caroténoïdes naturels et de la vitamine E.",
+      "buyers": "Formulateurs de nutricosmétiques et de soins de la peau de luxe, fabricants de capsules molles, producteurs d'aliments et de boissons fonctionnels.",
+      "packaging": "Conteneurs en aluminium inertés à l'azote ou bonbonnes en verre teinté",
+      "tiers": [
+        "Kit d'échantillons (250 ml)",
+        "5 L",
+        "25 L",
+        "100+ L"
+      ],
+      "compliance": [
+        "Profil en acides gras par GC-FID",
+        "Analyse de l'oxydation : indices de peroxyde et d'anisidine (Primoris)",
+        "Registre cosmétique européen CPNP et traçabilité des compléments alimentaires"
+      ],
+      "sensory": [],
+      "apps": [],
+      "compounds": [
+        {
+          "name": "Acide palmitoléique (oméga-7)",
+          "note": "part des acides gras totaux, approximative en volume"
+        }
+      ]
+    },
+    "cordyceps-militaris": {
+      "name": "Extrait de Cordyceps Militaris",
+      "aka": "Double extrait standardisé de sporophore",
+      "origin": "Culture contrôlée en haute altitude, vallée de Katmandou, Népal",
+      "profile": "Double extrait de sporophore standardisé à plus de 30 % de bêta-D-glucanes et à plus de 1,0 % de cordycépine, avec de l'adénosine.",
+      "buyers": "Marques de gélules de nutrition sportive, formulateurs de boissons fonctionnelles, assembleurs de cafés adaptogènes.",
+      "packaging": "Sachet aluminium à double ensachage, en fût fibre",
+      "tiers": [
+        "Kit d'échantillons (250 g)",
+        "1–5 kg",
+        "5–25 kg",
+        "25+ kg"
+      ],
+      "compliance": [
+        "Quantification de la cordycépine par HPLC",
+        "Métaux lourds et HAP",
+        "Recherche de pathogènes microbiologiques",
+        "Conformité « Novel Food » UE du sporophore du cultivar",
+        "Notification FAVV"
+      ],
+      "sensory": [],
+      "apps": [],
+      "compounds": [
+        {
+          "name": "Bêta-D-glucanes"
+        },
+        {
+          "name": "Cordycépine"
+        }
+      ]
+    }
+  }
+}

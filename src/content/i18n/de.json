@@ -1,0 +1,432 @@
+{
+  "site": {
+    "company": {
+      "legalForm": "Einzelunternehmen (eenmanszaak)"
+    },
+    "divisions": {
+      "1": {
+        "numeral": "Sparte I",
+        "title": "Kulinarische Botanicals & Gewürze",
+        "angle": "Ungezähmte Aromen, zertifizierte Reinheit. Direkt aus den Hochtälern des Himalaya in die besten Küchen und Destillerien Europas."
+      },
+      "2": {
+        "numeral": "Sparte II",
+        "title": "Seltene Gesundheits- & Wellness-Rohstoffe",
+        "angle": "Die Kronjuwelen der Himalaya-Pharmakognosie. Seltene, hochwirksame und ethisch geerntete Bioverbindungen für die nächste Generation von Wellness-Innovationen."
+      }
+    },
+    "countries": [
+      {
+        "name": "Belgien"
+      },
+      {
+        "name": "Deutschland"
+      },
+      {
+        "name": "Frankreich"
+      },
+      {
+        "name": "Niederlande"
+      },
+      {
+        "name": "Anderes EU-Land"
+      }
+    ],
+    "businessTypes": [
+      "Destillerie",
+      "HoReCa / Küchenchef",
+      "Hersteller von Nahrungsergänzungsmitteln",
+      "Distributor",
+      "Einzelhändler"
+    ],
+    "documents": [
+      "COA",
+      "MSDS",
+      "Pflanzengesundheitszeugnis",
+      "Laborbericht für das Bestimmungsland"
+    ],
+    "home": {
+      "eyebrow": "B2B-Großhandel · Brügge, Belgien",
+      "title": "Nepalesische Botanicals und Gewürze aus Hochlagen für europäische B2B-Einkäufer",
+      "intro": "Apex Imports beliefert Craft-Destillerien, kulinarische Betriebe und Wellness-Formulierer in ganz Europa und beschafft direkt in Nepal. Jede Charge wird von einem akkreditierten europäischen Labor (Primoris / Eurofins) geprüft und mit einem eigenen Analysenzertifikat ausgeliefert.",
+      "featured": {
+        "eyebrow": "In Belgien auf Lager",
+        "title": "Timur-Pfeffer aus Wildsammlung",
+        "text": "Unsere erste Partie befindet sich in Brügge und steht für B2B-Muster und Testbewertungen bereit: lebhaftes Grapefruit-Zitrus-Aroma mit dem prickelnden Sanshool-Abgang, den Destillateure und Köche suchen. Fordern Sie ein Musterset und das Analysenzertifikat der Charge an.",
+        "cta": "Timur-Muster anfordern",
+        "secondary": "Spezifikation ansehen"
+      },
+      "secondaryCta": "So werden Chargen geprüft",
+      "elevationTitle": "Wo jedes Produkt wächst",
+      "elevationIntro": "Die Höhenlage prägt Aroma und Wirkstoffgehalt. Jedes Produkt wird in einer definierten Höhenstufe des nepalesischen Himalaya geerntet; wählen Sie eines aus, um die Spezifikation zu sehen.",
+      "values": [
+        {
+          "title": "Direkt in Nepal beschafft",
+          "text": "Wir kaufen selbst bei Sammelgemeinschaften und Farmen ein, sodass jede Partie bis zu ihrem Tal und ihrer Saison rückverfolgbar ist."
+        },
+        {
+          "title": "In akkreditierten europäischen Laboren geprüft",
+          "text": "Eurofins und Primoris untersuchen auf Pestizide, Schwermetalle, Mykotoxine und mikrobiologische Sicherheit."
+        },
+        {
+          "title": "Verzollt geliefert ab Belgien",
+          "text": "Sendungen treffen DDP oder DAP in Antwerpen und Brüssel ein; die Weiterlieferung erfolgt von Brügge aus in ganz Europa."
+        },
+        {
+          "title": "Ein Zertifikat für jede Charge",
+          "text": "Jede Partienummer hat ihr eigenes Analysenzertifikat, erstellt für die Behörde in Ihrem Land."
+        }
+      ],
+      "standardsTitle": "Geprüft und dokumentiert nach",
+      "standards": [
+        "Eurofins",
+        "Primoris",
+        "FAVV / AFSCA",
+        "EU EC 396/2005 Pestizidrückstände",
+        "EU 2023/915 Kontaminanten",
+        "EU-Honigrichtlinie 2001/110/EC"
+      ],
+      "quoteTitle": "Sagen Sie uns, was Sie benötigen und wohin geliefert werden soll",
+      "quoteText": "Angebote werden in Brügge für eingetragene Unternehmen erstellt. Timur-Muster werden ab sofort aus Belgien versandt; die übrigen Produkte werden auf Bestellung im Voraus beschafft."
+    },
+    "compliance": {
+      "title": "Compliance und Laboranalysen",
+      "intro": "Europäische Einkäufer sollten einem Importeur nicht blind vertrauen müssen. Hier erfahren Sie, was wir prüfen, wer prüft und wie Sie eine Charge selbst kontrollieren können.",
+      "tests": [
+        {
+          "title": "Pestizidrückstände",
+          "text": "Multirückstandsanalyse gemäß den Rückstandshöchstgehalten der Verordnung (EC) 396/2005.",
+          "lab": "Primoris, Eurofins"
+        },
+        {
+          "title": "Schwermetalle",
+          "text": "Blei, Cadmium, Quecksilber und Arsen mittels ICP-MS.",
+          "lab": "Eurofins"
+        },
+        {
+          "title": "Mykotoxine",
+          "text": "Aflatoxin B1 und Gesamtaflatoxine mittels HPLC-FLD.",
+          "lab": "Eurofins"
+        },
+        {
+          "title": "Mikrobiologische Sicherheit",
+          "text": "Prüfung auf Krankheitserreger und Feuchtekontrolle bei jeder Partie vor der Freigabe.",
+          "lab": "Primoris"
+        }
+      ],
+      "workflowTitle": "Von der Erntepartie zur freigegebenen Charge",
+      "workflow": [
+        {
+          "title": "Erntepartie",
+          "text": "Jede Ernte wird nach Region, Höhenstufe und Saison erfasst und erhält eine Partienummer."
+        },
+        {
+          "title": "Ausfuhrabfertigung",
+          "text": "Das Pflanzengesundheitszeugnis und, soweit erforderlich, Ernte- und Ausfuhrgenehmigungen werden in Nepal ausgestellt."
+        },
+        {
+          "title": "Europäische Laboranalyse",
+          "text": "Proben der Partie gehen an Eurofins oder Primoris für den Prüfumfang, der für das Produkt gilt."
+        },
+        {
+          "title": "Einfuhr nach Belgien",
+          "text": "Die Sendung wird nach den EU-Einfuhrvorschriften und den Anforderungen der FAVV/AFSCA angemeldet."
+        },
+        {
+          "title": "Chargenfreigabe",
+          "text": "Die Charge wird mit ihrem Analysenzertifikat ausgeliefert, das der Partienummer auf der Verpackung zugeordnet ist."
+        }
+      ],
+      "countryTitle": "Laborberichte für Ihr Land",
+      "countryIntro": "Berichte werden nach den Anforderungen der Behörde im Bestimmungsland erstellt. Wählen Sie Ihr Land; die Auswahl gilt für die gesamte Website.",
+      "lookupTitle": "Chargennummer prüfen",
+      "lookupIntro": "Geben Sie die auf der Verpackung aufgedruckte Partienummer ein, um das zugehörige Zertifikat anzusehen.",
+      "repoTitle": "Musterzertifikate"
+    },
+    "sourcing": {
+      "title": "Beschaffung in Nepal",
+      "intro": "Alles, was wir verkaufen, wird in Nepal geerntet oder angebaut, zwischen den Terai-Vorbergen auf 400 Metern und alpinen Weiden auf 5.000 Metern.",
+      "sections": [
+        {
+          "title": "Ernte in der Höhe",
+          "text": "Wildprodukte wie Yarsagumba, Shilajit und Klippenhonig werden in kurzen saisonalen Zeitfenstern auf Grundlage in Nepal erteilter Erntegenehmigungen gesammelt. Angebaute Gewürze stammen von Hochlandfarmen in Taplejung, Ilam und den Tälern des mittleren Himalaya."
+        },
+        {
+          "title": "Zusammenarbeit mit Gemeinschaften",
+          "text": "Wir kaufen direkt bei Sammelgemeinschaften und Farmen zu vereinbarten Konditionen, damit diejenigen, die die Arbeit leisten, auch dafür bezahlt werden."
+        },
+        {
+          "title": "Eine Lieferkette, die Sie überprüfen können",
+          "text": "Jede Partie behält vom Tal bis in Ihr Lager dieselbe Nummer. Diese Nummer ist mit den Ausfuhrdokumenten und dem europäischen Laborzertifikat verknüpft."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Datenschutz und Cookies",
+      "paragraphs": [
+        "Diese Website setzt keine Tracking- oder Werbe-Cookies. Ihre Auswahl des Bestimmungslandes und des hellen/dunklen Modus wird in Ihrem eigenen Browser gespeichert, damit sie bei Ihrem nächsten Besuch erhalten bleibt.",
+        "Wenn Sie eine Angebotsanfrage, eine Kontaktnachricht oder eine Zertifikatsanfrage senden, werden die eingegebenen Angaben an Apex Imports übermittelt und ausschließlich zur Beantwortung dieser Anfrage verwendet. Sie werden weder verkauft noch zu Marketingzwecken weitergegeben.",
+        "Verantwortlicher für die Datenverarbeitung ist Apex Imports (Einzelunternehmen von Aanand Patel), Maria van Bourgondiëlaan 17/1, 8000 Brügge, Belgien, Unternehmensnummer BE1045.064.241.",
+        "Nach der DSGVO können Sie Auskunft über die bei uns gespeicherten Daten zu Ihrer Person, deren Berichtigung oder Löschung verlangen oder der Verwendung widersprechen, indem Sie an info@apeximports.be schreiben. Sie haben außerdem das Recht, Beschwerde bei der belgischen Datenschutzbehörde (gegevensbeschermingsautoriteit.be) einzulegen."
+      ]
+    }
+  },
+  "products": {
+    "timur": {
+      "name": "Timur",
+      "aka": "Nepalesischer Szechuanpfeffer",
+      "origin": "Mahabharat-Kette und Täler des mittleren Himalaya, Nepal",
+      "profile": "Lebhafte Grapefruit-Zitrus-Note, holzig-blumige Nuancen und ein intensives, prickelndes Hydroxy-alpha-Sanshool-Gefühl.",
+      "buyers": "Craft-Gin-Destillerien (Botanical-Korb), Sterneküchen, Hersteller von Spezialschokolade und Süßwaren.",
+      "packaging": "Vakuumversiegelte Folienbeutel in Fasertrommeln",
+      "tiers": [
+        "Musterset (500 g)",
+        "5–25 kg",
+        "25–100 kg",
+        "100+ kg"
+      ],
+      "compliance": [
+        "Zusammensetzung des ätherischen Öls mittels GC-MS (Eurofins)",
+        "Screening auf Pestizidrückstände (EU EC 396/2005)",
+        "Einhaltung der FAVV/AFSCA-Lebensmittelsicherheitsvorschriften"
+      ],
+      "sensory": [
+        "Zitrus",
+        "Blumig",
+        "Prickelnd"
+      ],
+      "apps": [
+        "Destillation",
+        "Küche"
+      ],
+      "incoterms": "DDP / DAP Antwerpen",
+      "compounds": [
+        {
+          "name": "Hydroxy-alpha-Sanshool"
+        }
+      ]
+    },
+    "long-pepper": {
+      "name": "Langer Pfeffer",
+      "aka": "Pipli",
+      "origin": "Vorberge des Himalaya und Übergangszone zu den Terai-Wäldern, Nepal",
+      "profile": "Komplexes süß-scharfes Aroma mit erdigen Schokoladennoten und hohem Piperingehalt.",
+      "buyers": "Entwickler von Pökelmischungen für handwerkliche Wurstwaren, Gewürzmischer, Craft-Destillateure von Amaro und Wermut.",
+      "packaging": "Mehrlagige feuchtigkeitsdichte Säcke",
+      "tiers": [
+        "Musterset (500 g)",
+        "5–25 kg",
+        "25–100 kg",
+        "100+ kg"
+      ],
+      "compliance": [
+        "Aflatoxin B1 und Gesamtaflatoxine (HPLC-FLD)",
+        "Schwermetalle (Pb, Cd, Hg)",
+        "Pflanzengesundheitszeugnis für die Ausfuhr"
+      ],
+      "sensory": [
+        "Scharf",
+        "Erdig"
+      ],
+      "apps": [
+        "Küche",
+        "Mischungen",
+        "Destillation"
+      ],
+      "incoterms": "DDP / DAP Brüssel",
+      "compounds": [
+        {
+          "name": "Piperin"
+        }
+      ]
+    },
+    "siltimur": {
+      "name": "Siltimur",
+      "aka": "Himalaya-Bergpfeffer",
+      "origin": "Östlicher Himalaya-Kamm, Nepal",
+      "profile": "Intensives Zitronengras-Citral-Aroma mit dezenter pfeffriger Unternote. Citral (Geranial + Neral) über 70 % des ätherischen Öls.",
+      "buyers": "Hersteller ätherischer Öle, Dufthäuser, Entwickler von Craft-Getränken, Importeure von Spezialgewürzen.",
+      "packaging": "Hermetisch verschlossene Aluminiumfässer mit Polyethylen-Innenbeutel",
+      "tiers": [
+        "Musterset (250 g)",
+        "5–25 kg",
+        "25–100 kg",
+        "100+ kg"
+      ],
+      "compliance": [
+        "Pestizid-Multirückstandsscreening (Primoris)",
+        "Feuchtigkeitsgehalt unter 10 %",
+        "Mikrobiologische Unbedenklichkeitsfreigabe"
+      ],
+      "sensory": [
+        "Zitrus",
+        "Pfeffrig"
+      ],
+      "apps": [
+        "Destillation",
+        "Mischungen"
+      ],
+      "compounds": []
+    },
+    "black-cardamom": {
+      "name": "Schwarzer Kardamom",
+      "aka": "Badi elaichi",
+      "origin": "Hochlandfarmen in Taplejung und Ilam, Nepal",
+      "profile": "Tief rauchig und kampferartig, reich an 1,8-Cineol, von Hand über Kiefernholzfeuer getrocknet.",
+      "buyers": "Destillateure dunkler Spirituosen (Whiskey- und Rum-Infusionen), Hersteller herzhafter Saucen, Distributoren für Gourmet-Küchenbedarf.",
+      "packaging": "Jutesäcke mit lebensmittelechten Polyethylen-Innenbeuteln",
+      "tiers": [
+        "Musterset (500 g)",
+        "5–25 kg",
+        "25–100 kg",
+        "100+ kg"
+      ],
+      "compliance": [
+        "Polyzyklische aromatische Kohlenwasserstoffe (PAK) innerhalb der Grenzwerte von EU 2023/915",
+        "Bestimmung des Gehalts an ätherischem Öl"
+      ],
+      "sensory": [
+        "Rauchig",
+        "Kampfer"
+      ],
+      "apps": [
+        "Destillation",
+        "Küche"
+      ],
+      "compounds": []
+    },
+    "shilajit": {
+      "name": "Shilajit-Harz",
+      "aka": "Himalaya-Mineralpech, gereinigtes Harz",
+      "origin": "Hochhimalaya, Regionen Dolpa und Mustang, Nepal",
+      "profile": "Glänzendes, pechschwarzes Harz mit rauchig-mineralischem Aroma, standardisiert auf mehr als 50 % Fulvosäure und mehr als 84 ionische Spurenmineralien.",
+      "buyers": "Entwickler von Premium-Nahrungsergänzungsmarken, ayurvedische Wellness-Häuser, Nutrazeutika-Entwickler.",
+      "packaging": "Lebensmittelechte, UV-undurchlässige Glasbehälter oder Stahlfässer",
+      "tiers": [
+        "Musterset (250 g)",
+        "1–5 kg",
+        "5–25 kg",
+        "25+ kg"
+      ],
+      "compliance": [
+        "Schwermetallpanel mittels ICP-MS: Pb, Cd, Hg, As (Eurofins)",
+        "Mykotoxinprüfung",
+        "Vorbereitet für die belgische FAVV-Notifizierung als Nahrungsergänzungsmittel"
+      ],
+      "sensory": [],
+      "apps": [],
+      "compounds": [
+        {
+          "name": "Fulvosäure"
+        }
+      ]
+    },
+    "mad-honey": {
+      "name": "Himalaya-Tollhonig",
+      "aka": "Wilder Klippenhonig",
+      "origin": "Felswände von Annapurna und Manaslu, Nepal",
+      "profile": "Tief rötlich-bernsteinfarbener Nektar mit kräuterig-blumigem Kratzen im Hals. Grayanotoxin-I wird bei jeder Charge mittels HPLC quantifiziert.",
+      "buyers": "Apitherapie-Spezialisten, Entwickler von Luxus-Wellness-Elixieren, Hersteller von Boutique-Spirituosen mit Botanicals.",
+      "packaging": "Versiegelte Edelstahlfässer mit lebensmittelechter Innenbeschichtung",
+      "tiers": [
+        "Musterset (500 g)",
+        "5–25 kg",
+        "25–100 kg",
+        "100+ kg"
+      ],
+      "compliance": [
+        "Grayanotoxin-Quantifizierung mittels HPLC bei jeder Charge",
+        "HMF und Diastaseaktivität (EU-Honigrichtlinie 2001/110/EC)",
+        "Zertifizierung: frei von Antibiotikarückständen"
+      ],
+      "sensory": [],
+      "apps": [],
+      "compounds": []
+    },
+    "yarsagumba": {
+      "name": "Yarsagumba",
+      "aka": "Raupenpilz",
+      "origin": "Alpine Weiden von Darchula und Dolpa, Nepal",
+      "profile": "Ganze, unversehrte Wildexemplare mit erdigem Pilz-Umami, nachgewiesenem Adenosingehalt über 0,15 % und gemessenen Cordycepinwerten.",
+      "buyers": "Distributoren für Traditionelle Chinesische Medizin, Luxus-Gesundheitshäuser, Entwickler adaptogener Tinkturen.",
+      "packaging": "Vakuumversiegelte Acryl-Präsentationsboxen mit Originalitätsverschluss",
+      "tiers": [
+        "Musterset (100 g)",
+        "500 g",
+        "1 kg",
+        "5+ kg"
+      ],
+      "compliance": [
+        "Ausfuhrgenehmigungen nach CITES-Anhang II",
+        "Erntegenehmigung des nepalesischen Forstministeriums",
+        "Artbestimmung mittels DNA-Barcoding (Eurofins)",
+        "Screening auf Schwermetalle und Radioaktivität"
+      ],
+      "sensory": [],
+      "apps": [],
+      "compounds": [
+        {
+          "name": "Adenosin"
+        }
+      ]
+    },
+    "seabuckthorn-oil": {
+      "name": "Sanddornfruchtfleischöl",
+      "aka": "Kaltgepresstes Öl aus Hochlagen",
+      "origin": "Täler von Upper Mustang und Manang, Nepal",
+      "profile": "Reich an Omega-7 (Palmitoleinsäure über 30 %), mit Omega-3, -6 und -9, natürlichen Carotinoiden und Vitamin E.",
+      "buyers": "Entwickler von Nutrikosmetik und Luxus-Hautpflege, Weichkapselhersteller, Hersteller funktioneller Lebensmittel und Getränke.",
+      "packaging": "Stickstoffgespülte Aluminiumbehälter oder Glasballons aus Dunkelglas",
+      "tiers": [
+        "Musterset (250 ml)",
+        "5 L",
+        "25 L",
+        "100+ L"
+      ],
+      "compliance": [
+        "Fettsäureprofil mittels GC-FID",
+        "Oxidationsprüfung: Peroxid- und Anisidinzahl (Primoris)",
+        "EU-CPNP-Kosmetikregister und Rückverfolgbarkeit für Nahrungsergänzungsmittel"
+      ],
+      "sensory": [],
+      "apps": [],
+      "compounds": [
+        {
+          "name": "Omega-7-Palmitoleinsäure",
+          "note": "Anteil an den Gesamtfettsäuren, Näherungswert nach Volumen"
+        }
+      ]
+    },
+    "cordyceps-militaris": {
+      "name": "Cordyceps Militaris Extrakt",
+      "aka": "Standardisierter Dual-Extrakt aus Fruchtkörpern",
+      "origin": "Kontrollierter Anbau in Hochlage, Kathmandu-Tal, Nepal",
+      "profile": "Dual-Extrakt aus Fruchtkörpern, standardisiert auf mehr als 30 % Beta-D-Glucane und mehr als 1,0 % Cordycepin, mit Adenosin.",
+      "buyers": "Kapselmarken für Sporternährung, Entwickler funktioneller Getränke, Hersteller adaptogener Kaffeemischungen.",
+      "packaging": "Doppelt verpackter Folienbeutel in Fasertrommel",
+      "tiers": [
+        "Musterset (250 g)",
+        "1–5 kg",
+        "5–25 kg",
+        "25+ kg"
+      ],
+      "compliance": [
+        "Cordycepin-Quantifizierung mittels HPLC",
+        "Schwermetalle und PAK",
+        "Mikrobiologische Prüfung auf Krankheitserreger",
+        "EU-Novel-Food-Konformität für Fruchtkörper aus Kulturstämmen",
+        "FAVV-Notifizierung"
+      ],
+      "sensory": [],
+      "apps": [],
+      "compounds": [
+        {
+          "name": "Beta-D-Glucane"
+        },
+        {
+          "name": "Cordycepin"
+        }
+      ]
+    }
+  }
+}

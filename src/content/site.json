@@ -1,11 +1,13 @@
 {
   "company": {
-    "name": "Apex Imports BV",
-    "kbo": "to be confirmed",
-    "vat": "to be confirmed",
-    "address": "to be confirmed, Belgium",
-    "whatsapp": "",
-    "email": "info@example.com"
+    "name": "Apex Imports",
+    "legalForm": "Eenmanszaak (sole proprietorship)",
+    "owner": "Aanand Patel",
+    "kbo": "1045.064.241",
+    "vat": "BE1045.064.241",
+    "address": "Maria van Bourgondiëlaan 17/1, 8000 Brugge (Bruges), Belgium",
+    "whatsapp": "+32 499 479 959",
+    "email": "info@apeximports.be"
   },
   "divisions": {
     "1": {
@@ -62,8 +64,16 @@
     "Destination-country lab report"
   ],
   "home": {
-    "title": "From 400 to 5,000 metres: nine Himalayan botanicals for European producers",
-    "intro": "Apex Imports supplies kitchens, distilleries and supplement formulators across Europe with spices and rare bio-compounds sourced directly in Nepal. Every batch is tested by an accredited European laboratory before release.",
+    "eyebrow": "B2B wholesale · Bruges, Belgium",
+    "title": "High-altitude Nepalese botanicals and spices for European B2B buyers",
+    "intro": "Apex Imports supplies craft distilleries, culinary businesses and wellness formulators across Europe, sourcing directly in Nepal. Every batch is tested by an accredited European laboratory (Primoris / Eurofins) and ships with its own certificate of analysis.",
+    "featured": {
+      "eyebrow": "In stock in Belgium",
+      "title": "Wild-Harvested Timur Pepper",
+      "text": "Our first lot is in Bruges and ready for B2B sample and trial evaluation: vibrant grapefruit-citrus aroma with the tingling sanshool finish distillers and chefs look for. Request a sample kit and the batch certificate of analysis.",
+      "cta": "Request a Timur sample",
+      "secondary": "View specification"
+    },
     "secondaryCta": "See how batches are tested",
     "elevationTitle": "Where each product grows",
     "elevationIntro": "Altitude shapes aroma and potency. Each product is harvested within a defined band of the Nepali Himalaya; select one to see its specification.",
@@ -77,8 +87,8 @@
         "text": "Eurofins and Primoris screen for pesticides, heavy metals, mycotoxins and microbiological safety."
       },
       {
-        "title": "Delivered duty paid in Belgium",
-        "text": "Shipments arrive DDP or DAP at Antwerp and Brussels, with onward delivery across Europe."
+        "title": "Delivered duty paid from Belgium",
+        "text": "Shipments arrive DDP or DAP at Antwerp and Brussels, with onward delivery from Bruges across Europe."
       },
       {
         "title": "A certificate for every batch",
@@ -95,7 +105,7 @@
       "EU Honey Directive 2001/110/EC"
     ],
     "quoteTitle": "Tell us what you need and where it ships",
-    "quoteText": "Quotes are prepared by our European wholesale desk for registered businesses. Sample kits are available for every product."
+    "quoteText": "Quotes are prepared in Bruges for registered businesses. Timur samples ship from Belgium now; the other products are sourced forward to order."
   },
   "compliance": {
     "title": "Compliance and lab testing",
@@ -172,9 +182,10 @@
   "privacy": {
     "title": "Privacy and cookies",
     "paragraphs": [
-      "This site sets no tracking or advertising cookies. Your destination-country choice is stored in your own browser so that it is remembered on your next visit.",
-      "When you send a quote request or ask for a certificate, the details you enter are sent to the Apex Imports wholesale desk and used only to answer that request.",
-      "The full privacy policy, including how to access or erase your data under the GDPR, will be published here before launch."
+      "This site sets no tracking or advertising cookies. Your destination-country and light/dark choices are stored in your own browser so that they are remembered on your next visit.",
+      "When you send a quote request, a contact message or a certificate request, the details you enter are sent to Apex Imports and used only to answer that request. They are not sold or shared for marketing.",
+      "The data controller is Apex Imports (sole proprietorship of Aanand Patel), Maria van Bourgondiëlaan 17/1, 8000 Brugge, Belgium, enterprise number BE1045.064.241.",
+      "Under the GDPR you can ask to see, correct or erase the data we hold about you, or object to its use, by writing to info@apeximports.be. You also have the right to lodge a complaint with the Belgian Data Protection Authority (gegevensbeschermingsautoriteit.be)."
     ]
   }
 }

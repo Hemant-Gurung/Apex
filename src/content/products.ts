@@ -1,4 +1,5 @@
 // Product catalogue. The data lives in products.json: edit it at /en/admin (npm run dev) or by hand.
+import { merge, overrides } from '../locale'
 import data from './products.json'
 
 export type Unit = 'kg' | 'L'
@@ -25,9 +26,10 @@ export type Sku = {
   sensory: string[]
   apps: string[]
   images: string[]
+  available?: boolean // in stock in Belgium; everything else is forward-sourced to order
 }
 
-export const skus = data as Sku[]
+export const skus = (data as Sku[]).map((s) => merge(s, overrides.products?.[s.id]))
 
 export const fmtAlt = ([lo, hi]: [number, number]) =>
   lo === hi ? `${lo.toLocaleString('en')} m` : `${lo.toLocaleString('en')}–${hi.toLocaleString('en')} m`

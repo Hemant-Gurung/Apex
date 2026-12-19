@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from 'react'
 import { fmtAlt, skus, type Sku } from './content/products'
 import { company, compliance, countries, divisions, home, privacy, sourcing } from './content/site'
-import { Banner, Link, Photo, useApp } from './shared'
+import { Banner, Link, Photo, t, useApp } from './shared'
 import { fmtAmount, minYield } from './yield'
 
 const MAX_ALT = 5000
@@ -39,11 +39,12 @@ function Elevation() {
 }
 
 export function Home() {
-  const { t, openRfq } = useApp()
+  const { openRfq, setRfq } = useApp()
+  const featured = skus.find((s) => s.available)
   return (
     <>
-      <title>Apex Imports: Himalayan botanicals for European trade buyers</title>
-      <Banner title={home.title} tall>
+      <title>{`Apex Imports: ${t('Nepalese botanicals and spices for European B2B buyers')}`}</title>
+      <Banner title={home.title} eyebrow={home.eyebrow} tall>
         <p>{home.intro}</p>
         <div className="actions">
           <button className="btn" onClick={openRfq}>
@@ -54,6 +55,37 @@ export function Home() {
           </Link>
         </div>
       </Banner>
+
+      {featured && (
+        <section className="wrap">
+          <div className="featured">
+            <Photo name={featured.images[0]} alt={home.featured.title} ratio="4 / 3" />
+            <div>
+              <p className="eyebrow">{home.featured.eyebrow}</p>
+              <h2>{home.featured.title}</h2>
+              <p className="latin">{featured.latin}</p>
+              <p>{home.featured.text}</p>
+              <div className="actions">
+                <button className="btn" onClick={() => setRfq(featured.id, {}, true)}>
+                  {home.featured.cta}
+                </button>
+                <Link className="btn ghost" to={`/product/${featured.id}`}>
+                  {home.featured.secondary}
+                </Link>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      <section className="wrap values">
+        {home.values.map((v) => (
+          <div key={v.title}>
+            <h3>{v.title}</h3>
+            <p>{v.text}</p>
+          </div>
+        ))}
+      </section>
 
       <section className="wrap">
         <h2>{t('nav.products')}</h2>
@@ -80,15 +112,6 @@ export function Home() {
         <h2>{home.elevationTitle}</h2>
         <p className="lede">{home.elevationIntro}</p>
         <Elevation />
-      </section>
-
-      <section className="wrap values">
-        {home.values.map((v) => (
-          <div key={v.title}>
-            <h3>{v.title}</h3>
-            <p>{v.text}</p>
-          </div>
-        ))}
       </section>
 
       <section className="wrap">
@@ -119,15 +142,19 @@ function Filter({ label, options, value, onChange }: { label: string; options: s
       <span>{label}</span>
       {['', ...options].map((o) => (
         <button key={o} aria-pressed={value === o} onClick={() => onChange(o)}>
-          {o || 'All'}
+          {o || t('All')}
         </button>
       ))}
     </div>
   )
 }
 
+function Status({ sku }: { sku: Sku }) {
+  return <p className={sku.available ? 'status ready' : 'status'}>{t(sku.available ? 'status.ready' : 'status.forward')}</p>
+}
+
 function ProductGrid({ items }: { items: Sku[] }) {
-  const { t, setRfq } = useApp()
+  const { setRfq } = useApp()
   return (
     <div className="grid">
       {items.map((s) => (
@@ -137,6 +164,7 @@ function ProductGrid({ items }: { items: Sku[] }) {
             <h2>{s.name}</h2>
             <p className="latin">{s.latin || s.aka}</p>
             <p>{fmtAlt(s.alt)}</p>
+            <Status sku={s} />
           </Link>
           <button className="btn ghost" onClick={() => setRfq(s.id, {}, true)}>
             {t('cta.add')}
@@ -148,7 +176,6 @@ function ProductGrid({ items }: { items: Sku[] }) {
 }
 
 export function Catalog({ division }: { division?: 1 | 2 }) {
-  const { t } = useApp()
   const [sensory, setSensory] = useState('')
   const [app, setApp] = useState('')
   const div = division ? divisions[division] : null
@@ -165,12 +192,12 @@ export function Catalog({ division }: { division?: 1 | 2 }) {
       <section className="wrap">
       {division && uniq('sensory').length > 0 && (
         <div className="filters">
-          <Filter label="Sensory profile" options={uniq('sensory')} value={sensory} onChange={setSensory} />
-          <Filter label="Application" options={uniq('apps')} value={app} onChange={setApp} />
+          <Filter label={t('Sensory profile')} options={uniq('sensory')} value={sensory} onChange={setSensory} />
+          <Filter label={t('Application')} options={uniq('apps')} value={app} onChange={setApp} />
         </div>
       )}
       <ProductGrid items={shown} />
-      {shown.length === 0 && <p>No product matches both filters. Clear one to see more.</p>}
+      {shown.length === 0 && <p>{t('No product matches both filters. Clear one to see more.')}</p>}
       </section>
     </>
   )
@@ -183,22 +210,22 @@ function Calculator({ sku }: { sku: Sku }) {
   const qty = Number.isFinite(raw) ? Math.min(max, Math.max(min, raw)) : min
   return (
     <div className="panel">
-      <h2>Batch yield calculator</h2>
-      <p>Enter a batch size to see the minimum active-compound content guaranteed by our standardisation spec.</p>
+      <h2>{t('Batch yield calculator')}</h2>
+      <p>{t('Enter a batch size to see the minimum active-compound content guaranteed by our standardisation spec.')}</p>
       <div className="calc-inputs">
         <label>
-          Batch size ({sku.unit})
+          {t('Batch size')} ({sku.unit})
           <input type="number" min={min} max={max} step="any" value={Number.isFinite(raw) ? raw : ''} onChange={(e) => setRaw(e.target.valueAsNumber)} />
         </label>
-        <input type="range" aria-label={`Batch size in ${sku.unit}`} min={min} max={max} step={min < 1 ? 0.5 : 1} value={qty} onChange={(e) => setRaw(e.target.valueAsNumber)} />
+        <input type="range" aria-label={`${t('Batch size')} (${sku.unit})`} min={min} max={max} step={min < 1 ? 0.5 : 1} value={qty} onChange={(e) => setRaw(e.target.valueAsNumber)} />
       </div>
       {sku.compounds.length ? (
         <table>
           <thead>
             <tr>
-              <th>Compound</th>
-              <th>Spec</th>
-              <th>Guaranteed minimum in {qty} {sku.unit}</th>
+              <th>{t('Compound')}</th>
+              <th>{t('Spec')}</th>
+              <th>{t('Guaranteed minimum in {qty} {unit}', { qty, unit: sku.unit })}</th>
             </tr>
           </thead>
           <tbody>
@@ -216,25 +243,24 @@ function Calculator({ sku }: { sku: Sku }) {
         </table>
       ) : (
         <p className="note">
-          This product has no standardisation spec expressed per kilogram, so no yield is calculated. Measured values are
-          reported on each batch certificate.
+          {t('This product has no standardisation spec expressed per kilogram, so no yield is calculated. Measured values are reported on each batch certificate.')}
         </p>
       )}
       <button className="btn" onClick={() => setRfq(sku.id, { qty }, true)}>
-        Add {qty} {sku.unit} to quote
+        {t('Add {qty} {unit} to quote', { qty, unit: sku.unit })}
       </button>
     </div>
   )
 }
 
 export function Product({ sku }: { sku: Sku }) {
-  const { t, country, setRfq, openCoa } = useApp()
+  const { country, setRfq, openCoa } = useApp()
   const div = divisions[sku.division]
   const facts = [
-    ['Origin', `${sku.origin} (${fmtAlt(sku.alt)})`],
-    ['Profile', sku.profile],
-    ['Typical buyers', sku.buyers],
-    ['Packaging', sku.packaging],
+    [t('Origin'), `${sku.origin} (${fmtAlt(sku.alt)})`],
+    [t('Profile'), sku.profile],
+    [t('Typical buyers'), sku.buyers],
+    [t('Packaging'), sku.packaging],
     ...(sku.incoterms ? [['Incoterms', sku.incoterms]] : []),
   ]
   const jsonLd = {
@@ -249,7 +275,7 @@ export function Product({ sku }: { sku: Sku }) {
   }
   return (
     <>
-      <title>{`${sku.name} wholesale | Apex Imports`}</title>
+      <title>{`${sku.name} ${t('wholesale')} | Apex Imports`}</title>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Banner title={sku.name} crumbs={[{ label: div.title, to: div.path }, { label: sku.name }]}>
         <p className="latin">
@@ -264,12 +290,13 @@ export function Product({ sku }: { sku: Sku }) {
       <section className="wrap">
       <div className="product">
         <div className="gallery">
-          <Photo name={sku.images[0]} alt={`${sku.name} macro detail`} ratio="4 / 5" />
+          <Photo name={sku.images[0]} alt={`${sku.name}: ${t('macro detail')}`} ratio="4 / 5" />
           {sku.images.slice(1).map((n) => (
-            <Photo key={n} name={n} alt={`${sku.name} bulk packaging`} ratio="3 / 2" />
+            <Photo key={n} name={n} alt={`${sku.name}: ${t('bulk packaging')}`} ratio="3 / 2" />
           ))}
         </div>
         <div>
+          <Status sku={sku} />
           <dl className="facts">
             {facts.map(([k, v]) => (
               <div key={k}>
@@ -287,9 +314,9 @@ export function Product({ sku }: { sku: Sku }) {
             </button>
           </div>
           <p className="country-badge">
-            Shipping to {country.name}: the batch lab report is prepared against {country.regulator} requirements.{' '}
+            {t('Shipping to {country}: the batch lab report is prepared against {regulator} requirements.', { country: country.name, regulator: country.regulator })}{' '}
             <button className="link" onClick={() => setRfq(sku.id, {}, true)}>
-              Request the {country.regulator} report
+              {t('Request the {regulator} report', { regulator: country.regulator })}
             </button>
           </p>
         </div>
@@ -298,8 +325,8 @@ export function Product({ sku }: { sku: Sku }) {
       <div className="two-col">
         <Calculator sku={sku} />
         <div className="panel">
-          <h2>Volume tiers</h2>
-          <p>Pricing is quoted per tier and destination.</p>
+          <h2>{t('Volume tiers')}</h2>
+          <p>{t('Pricing is quoted per tier and destination.')}</p>
           <table>
             <tbody>
               {sku.tiers.map((tier) => (
@@ -307,14 +334,14 @@ export function Product({ sku }: { sku: Sku }) {
                   <td>{tier}</td>
                   <td className="num">
                     <button className="link" onClick={() => setRfq(sku.id, { tier }, true)}>
-                      Quote this tier
+                      {t('Quote this tier')}
                     </button>
                   </td>
                 </tr>
               ))}
             </tbody>
           </table>
-          <h2>Compliance and lab standards</h2>
+          <h2>{t('Compliance and lab standards')}</h2>
           <ul className="checks">
             {sku.compliance.map((c) => (
               <li key={c}>{c}</li>
@@ -335,28 +362,28 @@ function BatchLookup() {
     const batch = String(new FormData(e.currentTarget).get('batch')).trim().toUpperCase()
     const code = /^APX-([A-Z]{3})-\d{4}-\d{2}$/.exec(batch)?.[1]
     const sku = skus.find((s) => s.code === code)
-    if (!sku) return setError(`"${batch}" is not a batch number we recognise. The format is APX-TIM-2025-01; check the label and try again.`)
+    if (!sku) return setError(t('"{batch}" is not a batch number we recognise. The format is APX-TIM-2025-01; check the label and try again.', { batch }))
     setError('')
     openCoa(sku, batch)
   }
   return (
     <form className="lookup" onSubmit={onSubmit}>
       <label>
-        Batch lot number
+        {t('Batch lot number')}
         <input name="batch" required placeholder="APX-TIM-2025-01" autoComplete="off" spellCheck={false} />
       </label>
-      <button className="btn">Preview certificate</button>
+      <button className="btn">{t('Preview certificate')}</button>
       {error && <p className="error" role="alert">{error}</p>}
     </form>
   )
 }
 
 export function Compliance() {
-  const { t, country, setCountry, openCoa } = useApp()
+  const { country, setCountry, openCoa } = useApp()
   const c = compliance
   return (
     <>
-      <title>Compliance and lab testing | Apex Imports</title>
+      <title>{`${c.title} | Apex Imports`}</title>
       <Banner title={c.title} crumbs={[{ label: c.title }]}>
         <p>{c.intro}</p>
       </Banner>
@@ -393,7 +420,7 @@ export function Compliance() {
             ))}
           </div>
           <p className="country-badge">
-            Reports for {country.name} are prepared against {country.regulator} requirements.
+            {t('Reports for {country} are prepared against {regulator} requirements.', { country: country.name, regulator: country.regulator })}
           </p>
         </div>
         <div className="panel">
@@ -429,13 +456,13 @@ export function Compliance() {
 export function Sourcing() {
   return (
     <>
-      <title>Sourcing in Nepal | Apex Imports</title>
+      <title>{`${sourcing.title} | Apex Imports`}</title>
       <Banner title={sourcing.title} crumbs={[{ label: sourcing.title }]} image="apx-origin-harvest-valley-01.webp">
         <p>{sourcing.intro}</p>
       </Banner>
       <section className="wrap">
       <div className="story">
-        <Photo name="apx-origin-harvest-valley-01.webp" alt="Harvest valley in the Nepali Himalaya" ratio="3 / 2" />
+        <Photo name="apx-origin-harvest-valley-01.webp" alt={t('Harvest valley in the Nepali Himalaya')} ratio="3 / 2" />
         <div>
           {sourcing.sections.map((s) => (
             <div key={s.title}>
@@ -453,7 +480,7 @@ export function Sourcing() {
 export function Privacy() {
   return (
     <>
-      <title>Privacy and cookies | Apex Imports</title>
+      <title>{`${privacy.title} | Apex Imports`}</title>
       <Banner title={privacy.title} crumbs={[{ label: privacy.title }]} />
       <section className="wrap narrow">
         {privacy.paragraphs.map((p) => (

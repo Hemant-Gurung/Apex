@@ -1,8 +1,10 @@
 // Content editor for src/content/*.json. Loaded in development only (see App.tsx); saving goes
 // through the dev-server endpoint in vite.config.ts. There is no login because it never ships.
 import { useState } from 'react'
-import { skus, type Sku } from './content/products'
-import { site as siteData } from './content/site'
+// The raw English files, not the translated view: this screen edits the originals.
+import productData from './content/products.json'
+import type { Sku } from './content/products'
+import siteData from './content/site.json'
 import { Banner } from './shared'
 
 type Json = string | number | Json[] | { [k: string]: Json }
@@ -25,7 +27,9 @@ const LABELS: Record<string, string> = {
   kbo: 'KBO/BCE enterprise number',
   vat: 'VAT/BTW number',
   email: 'Contact email shown on the contact page (empty hides it)',
-  whatsapp: 'WhatsApp number with country code, e.g. +32 470 12 34 56 (empty hides the button)',
+  whatsapp: 'Phone / WhatsApp number with country code (empty hides the links)',
+  legalForm: 'Legal form',
+  owner: 'Owner (sole proprietor)',
 }
 const label = (k: string) => LABELS[k] ?? k.replace(/([A-Z])/g, ' $1').replace(/^./, (c) => c.toUpperCase())
 
@@ -122,7 +126,7 @@ function validate(products: Sku[]) {
 }
 
 export default function Admin() {
-  const [products, setProducts] = useState<Sku[]>(() => structuredClone(skus))
+  const [products, setProducts] = useState<Sku[]>(() => structuredClone(productData as Sku[]))
   const [site, setSite] = useState(() => structuredClone(siteData) as Record<string, Json>)
   // Tab and selected product live in the URL hash, so they survive the reload that follows a save.
   const [where, setWhere] = useState(() => location.hash.slice(1) || 'products/0')
@@ -178,7 +182,7 @@ export default function Admin() {
               ))}
               <button
                 onClick={() => {
-                  setProducts([...products, blank(skus[0] as unknown as Json) as unknown as Sku])
+                  setProducts([...products, blank(productData[0] as unknown as Json) as unknown as Sku])
                   go(`products/${products.length}`)
                 }}
               >

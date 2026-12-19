@@ -50,7 +50,8 @@
     "images": [
       "apx-timur-macro-01.jpg",
       "apx-timur-packaging-01.webp"
-    ]
+    ],
+    "available": true
   },
   {
     "id": "long-pepper",

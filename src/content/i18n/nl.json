@@ -1,0 +1,432 @@
+{
+  "site": {
+    "company": {
+      "legalForm": "Eenmanszaak"
+    },
+    "divisions": {
+      "1": {
+        "numeral": "Divisie I",
+        "title": "Culinaire botanicals & specerijen",
+        "angle": "Ongetemde smaken, gecertificeerde zuiverheid. Rechtstreeks uit de hooggelegen valleien van de Himalaya naar de beste keukens en distilleerderijen van Europa."
+      },
+      "2": {
+        "numeral": "Divisie II",
+        "title": "Zeldzame gezondheids- & wellnessproducten",
+        "angle": "De kroonjuwelen van de Himalaya-farmacognosie. Zeldzame, krachtige en ethisch geoogste bioactieve stoffen voor de volgende generatie wellnessinnovatie."
+      }
+    },
+    "countries": [
+      {
+        "name": "België"
+      },
+      {
+        "name": "Duitsland"
+      },
+      {
+        "name": "Frankrijk"
+      },
+      {
+        "name": "Nederland"
+      },
+      {
+        "name": "Ander EU-land"
+      }
+    ],
+    "businessTypes": [
+      "Distilleerderij",
+      "HoReCa / chef-kok",
+      "Supplementformuleerder",
+      "Distributeur",
+      "Detailhandelaar"
+    ],
+    "documents": [
+      "COA",
+      "MSDS",
+      "Fytosanitair certificaat",
+      "Labrapport voor het land van bestemming"
+    ],
+    "home": {
+      "eyebrow": "B2B-groothandel · Brugge, België",
+      "title": "Nepalese botanicals en specerijen uit het hooggebergte voor Europese B2B-afnemers",
+      "intro": "Apex Imports levert aan ambachtelijke distilleerderijen, culinaire bedrijven en wellnessformuleerders in heel Europa en koopt rechtstreeks in Nepal in. Elke batch wordt getest door een geaccrediteerd Europees laboratorium (Primoris / Eurofins) en wordt geleverd met een eigen analysecertificaat.",
+      "featured": {
+        "eyebrow": "Op voorraad in België",
+        "title": "Wildgeplukte Timurpeper",
+        "text": "Ons eerste lot ligt in Brugge en is beschikbaar voor B2B-stalen en proefevaluatie: een levendig aroma van pompelmoes en citrus met de tintelende sanshool-afdronk die distillateurs en chefs zoeken. Vraag een proefpakket en het analysecertificaat van de batch aan.",
+        "cta": "Een Timur-staal aanvragen",
+        "secondary": "Specificatie bekijken"
+      },
+      "secondaryCta": "Bekijk hoe batches worden getest",
+      "elevationTitle": "Waar elk product groeit",
+      "elevationIntro": "De hoogte bepaalt aroma en werkzaamheid. Elk product wordt geoogst binnen een afgebakende hoogtezone van de Nepalese Himalaya; selecteer er een om de specificatie te bekijken.",
+      "values": [
+        {
+          "title": "Rechtstreeks ingekocht in Nepal",
+          "text": "Wij kopen zelf in bij plukgemeenschappen en boerderijen, zodat elk lot te herleiden is tot zijn vallei en seizoen."
+        },
+        {
+          "title": "Getest in geaccrediteerde Europese labs",
+          "text": "Eurofins en Primoris screenen op pesticiden, zware metalen, mycotoxinen en microbiologische veiligheid."
+        },
+        {
+          "title": "Geleverd inclusief rechten vanuit België",
+          "text": "Zendingen komen DDP of DAP aan in Antwerpen en Brussel, met verdere levering vanuit Brugge in heel Europa."
+        },
+        {
+          "title": "Een certificaat voor elke batch",
+          "text": "Elk lotnummer heeft een eigen analysecertificaat, opgesteld voor de bevoegde autoriteit in uw land."
+        }
+      ],
+      "standardsTitle": "Getest en gedocumenteerd volgens",
+      "standards": [
+        "Eurofins",
+        "Primoris",
+        "FAVV / AFSCA",
+        "EU EC 396/2005 residuen van pesticiden",
+        "EU 2023/915 contaminanten",
+        "EU-honingrichtlijn 2001/110/EC"
+      ],
+      "quoteTitle": "Laat ons weten wat u nodig hebt en waar het naartoe moet",
+      "quoteText": "Offertes worden in Brugge opgesteld voor geregistreerde ondernemingen. Timur-stalen worden nu vanuit België verzonden; de andere producten worden op bestelling ingekocht."
+    },
+    "compliance": {
+      "title": "Compliance en labtests",
+      "intro": "Europese afnemers hoeven een importeur niet op zijn woord te geloven. Dit is wat wij testen, wie het test en hoe u een batch zelf kunt controleren.",
+      "tests": [
+        {
+          "title": "Residuen van pesticiden",
+          "text": "Multiresiduscreening getoetst aan de maximumresidugehalten van Verordening (EG) 396/2005.",
+          "lab": "Primoris, Eurofins"
+        },
+        {
+          "title": "Zware metalen",
+          "text": "Lood, cadmium, kwik en arseen via ICP-MS.",
+          "lab": "Eurofins"
+        },
+        {
+          "title": "Mycotoxinen",
+          "text": "Aflatoxine B1 en totaal aflatoxinen via HPLC-FLD.",
+          "lab": "Eurofins"
+        },
+        {
+          "title": "Microbiologische veiligheid",
+          "text": "Pathogenentest en vochtcontrole op elk lot vóór vrijgave.",
+          "lab": "Primoris"
+        }
+      ],
+      "workflowTitle": "Van oogstlot tot vrijgegeven batch",
+      "workflow": [
+        {
+          "title": "Oogstlot",
+          "text": "Elke oogst wordt geregistreerd per regio, hoogtezone en seizoen en krijgt een lotnummer."
+        },
+        {
+          "title": "Uitvoerinklaring",
+          "text": "Het fytosanitair certificaat en, waar vereist, de oogst- en uitvoervergunningen worden in Nepal afgegeven."
+        },
+        {
+          "title": "Europese labtests",
+          "text": "Stalen uit het lot gaan naar Eurofins of Primoris voor het analysepakket dat op het product van toepassing is."
+        },
+        {
+          "title": "Invoer in België",
+          "text": "De zending wordt aangegeven volgens de EU-invoerregels en de vereisten van het FAVV/AFSCA."
+        },
+        {
+          "title": "Vrijgave van de batch",
+          "text": "De batch wordt verzonden met het bijbehorende analysecertificaat, dat overeenstemt met het lotnummer op de verpakking."
+        }
+      ],
+      "countryTitle": "Labrapporten voor uw land",
+      "countryIntro": "Rapporten worden opgesteld volgens de vereisten van de bevoegde autoriteit in het land van bestemming. Kies uw land; de keuze geldt voor de hele site.",
+      "lookupTitle": "Een batchnummer controleren",
+      "lookupIntro": "Voer het lotnummer in dat op de verpakking is gedrukt om het certificaat te bekijken.",
+      "repoTitle": "Voorbeeldcertificaten"
+    },
+    "sourcing": {
+      "title": "Sourcing in Nepal",
+      "intro": "Alles wat wij verkopen, wordt in Nepal geoogst of geteeld, tussen de uitlopers van de Terai op 400 meter en de alpenweiden op 5.000 meter.",
+      "sections": [
+        {
+          "title": "Oogsten op hoogte",
+          "text": "Wilde producten zoals Yarsagumba, Shilajit en klifhoning worden ingezameld in korte seizoensperiodes, op basis van oogstvergunningen die in Nepal worden afgegeven. Geteelde specerijen komen van hooggelegen boerderijen in Taplejung, Ilam en de valleien van de midden-Himalaya."
+        },
+        {
+          "title": "Samenwerken met gemeenschappen",
+          "text": "Wij kopen rechtstreeks in bij plukgemeenschappen en boerderijen, tegen overeengekomen voorwaarden, zodat de mensen die het werk doen ook degenen zijn die ervoor worden betaald."
+        },
+        {
+          "title": "Een toeleveringsketen die u kunt controleren",
+          "text": "Elk lot behoudt één nummer, van de vallei tot in uw magazijn. Dat nummer verwijst naar de uitvoerdocumenten en het certificaat van het Europese laboratorium."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy en cookies",
+      "paragraphs": [
+        "Deze site plaatst geen tracking- of advertentiecookies. Uw keuze voor het land van bestemming en voor de lichte of donkere modus wordt in uw eigen browser opgeslagen, zodat ze bij uw volgende bezoek wordt onthouden.",
+        "Wanneer u een offerteaanvraag, een contactbericht of een certificaataanvraag verzendt, worden de gegevens die u invult naar Apex Imports gestuurd en uitsluitend gebruikt om die aanvraag te beantwoorden. Ze worden niet verkocht en niet gedeeld voor marketingdoeleinden.",
+        "De verwerkingsverantwoordelijke is Apex Imports (eenmanszaak van Aanand Patel), Maria van Bourgondiëlaan 17/1, 8000 Brugge, België, ondernemingsnummer BE1045.064.241.",
+        "Op grond van de AVG (GDPR) kunt u vragen om de gegevens die wij over u bewaren in te zien, te laten verbeteren of te laten wissen, of bezwaar maken tegen het gebruik ervan, door te schrijven naar info@apeximports.be. U hebt ook het recht om een klacht in te dienen bij de Belgische Gegevensbeschermingsautoriteit (gegevensbeschermingsautoriteit.be)."
+      ]
+    }
+  },
+  "products": {
+    "timur": {
+      "name": "Timur",
+      "aka": "Nepalese sichuanpeper",
+      "origin": "Mahabharat-gebergte en valleien van de midden-Himalaya, Nepal",
+      "profile": "Levendige pompelmoes en citrus, houtig-florale tonen en een intens tintelend hydroxy-alpha-sanshool-effect.",
+      "buyers": "Ambachtelijke gindistilleerderijen (botanical basket), keukens met Michelinster, speciaalchocolade en confiserie.",
+      "packaging": "Vacuümverzegelde foliezakken in kartonnen vaten",
+      "tiers": [
+        "Proefpakket (500 g)",
+        "5–25 kg",
+        "25–100 kg",
+        "100+ kg"
+      ],
+      "compliance": [
+        "Samenstelling van de etherische olie via GC-MS (Eurofins)",
+        "Screening op residuen van pesticiden (EU EC 396/2005)",
+        "Conform de FAVV/AFSCA-voedselveiligheidsvoorschriften"
+      ],
+      "sensory": [
+        "Citrus",
+        "Floraal",
+        "Tintelend"
+      ],
+      "apps": [
+        "Distillatie",
+        "Culinair"
+      ],
+      "incoterms": "DDP / DAP Antwerpen",
+      "compounds": [
+        {
+          "name": "Hydroxy-alpha-sanshool"
+        }
+      ]
+    },
+    "long-pepper": {
+      "name": "Lange peper",
+      "aka": "Pipli",
+      "origin": "Uitlopers van de Himalaya en overgangszone naar het Terai-woud, Nepal",
+      "profile": "Complex zoet-scherp aroma met aardse chocoladetonen en een hoog piperinegehalte.",
+      "buyers": "Formuleerders van pekelmengsels voor ambachtelijke charcuterie, specerijenmengers, ambachtelijke amaro- en vermoutdistillateurs.",
+      "packaging": "Meerlaagse vochtdichte zakken",
+      "tiers": [
+        "Proefpakket (500 g)",
+        "5–25 kg",
+        "25–100 kg",
+        "100+ kg"
+      ],
+      "compliance": [
+        "Aflatoxine B1 en totaal aflatoxinen (HPLC-FLD)",
+        "Zware metalen (Pb, Cd, Hg)",
+        "Fytosanitair uitvoercertificaat"
+      ],
+      "sensory": [
+        "Scherp",
+        "Aards"
+      ],
+      "apps": [
+        "Culinair",
+        "Mengen",
+        "Distillatie"
+      ],
+      "incoterms": "DDP / DAP Brussel",
+      "compounds": [
+        {
+          "name": "Piperine"
+        }
+      ]
+    },
+    "siltimur": {
+      "name": "Siltimur",
+      "aka": "Himalaya-bergpeper",
+      "origin": "Oostelijke Himalayakam, Nepal",
+      "profile": "Intens aroma van citroengras en citral met een subtiele peperige ondertoon. Citral (geranial + neral) meer dan 70% van de etherische olie.",
+      "buyers": "Extracteurs van etherische olie, parfumhuizen, formuleerders van ambachtelijke dranken, importeurs van speciaalspecerijen.",
+      "packaging": "Hermetisch afgesloten aluminium vaten met polyethyleen binnenzak",
+      "tiers": [
+        "Proefpakket (250 g)",
+        "5–25 kg",
+        "25–100 kg",
+        "100+ kg"
+      ],
+      "compliance": [
+        "Multiresiduscreening op pesticiden (Primoris)",
+        "Vochtgehalte lager dan 10%",
+        "Vrijgave op microbiologische veiligheid"
+      ],
+      "sensory": [
+        "Citrus",
+        "Peperig"
+      ],
+      "apps": [
+        "Distillatie",
+        "Mengen"
+      ],
+      "compounds": []
+    },
+    "black-cardamom": {
+      "name": "Zwarte kardemom",
+      "aka": "Badi elaichi",
+      "origin": "Hooggelegen boerderijen in Taplejung en Ilam, Nepal",
+      "profile": "Diep rokerig en kamferachtig, rijk aan 1,8-cineol, met de hand gedroogd boven vuur van dennenhout.",
+      "buyers": "Distillateurs van donkere sterkedrank (infusie van whisky en rum), producenten van hartige sauzen, distributeurs van gastronomische producten.",
+      "packaging": "Jutezakken met binnenzakken van voedselveilig polyethyleen",
+      "tiers": [
+        "Proefpakket (500 g)",
+        "5–25 kg",
+        "25–100 kg",
+        "100+ kg"
+      ],
+      "compliance": [
+        "Polycyclische aromatische koolwaterstoffen (PAK) binnen de grenswaarden van EU 2023/915",
+        "Bepaling van het gehalte aan vluchtige olie"
+      ],
+      "sensory": [
+        "Rokerig",
+        "Kamfer"
+      ],
+      "apps": [
+        "Distillatie",
+        "Culinair"
+      ],
+      "compounds": []
+    },
+    "shilajit": {
+      "name": "Shilajit-hars",
+      "aka": "Himalaya-mineraalpek, gezuiverde hars",
+      "origin": "Hoge Himalaya, regio's Dolpa en Mustang, Nepal",
+      "profile": "Glanzende pekzwarte hars met een rokerig mineraal aroma, gestandaardiseerd op meer dan 50% fulvinezuur en meer dan 84 ionische sporenmineralen.",
+      "buyers": "Formuleerders van premium supplementenmerken, ayurvedische wellnesshuizen, ontwikkelaars van nutraceuticals.",
+      "packaging": "Voedselveilige uv-werende glazen potten of stalen vaten",
+      "tiers": [
+        "Proefpakket (250 g)",
+        "1–5 kg",
+        "5–25 kg",
+        "25+ kg"
+      ],
+      "compliance": [
+        "Zwaremetalenpanel via ICP-MS: Pb, Cd, Hg, As (Eurofins)",
+        "Mycotoxinetest",
+        "Klaar voor notificatie als voedingssupplement bij het Belgische FAVV"
+      ],
+      "sensory": [],
+      "apps": [],
+      "compounds": [
+        {
+          "name": "Fulvinezuur"
+        }
+      ]
+    },
+    "mad-honey": {
+      "name": "Himalaya Mad Honey",
+      "aka": "Wilde klifhoning",
+      "origin": "Rotswanden van Annapurna en Manaslu, Nepal",
+      "profile": "Diep roodachtig-amberkleurige nectar met een kruidig-florale prikkeling in de keel. Grayanotoxine-I wordt op elke batch gekwantificeerd via HPLC.",
+      "buyers": "Apitherapiespecialisten, formuleerders van luxueuze wellnesselixirs, producenten van exclusieve botanische sterkedrank.",
+      "packaging": "Verzegelde roestvrijstalen vaten met voedselveilige binnencoating",
+      "tiers": [
+        "Proefpakket (500 g)",
+        "5–25 kg",
+        "25–100 kg",
+        "100+ kg"
+      ],
+      "compliance": [
+        "Kwantificering van grayanotoxine via HPLC op elke batch",
+        "HMF en diastase-activiteit (EU-honingrichtlijn 2001/110/EC)",
+        "Certificering vrij van antibioticaresiduen"
+      ],
+      "sensory": [],
+      "apps": [],
+      "compounds": []
+    },
+    "yarsagumba": {
+      "name": "Yarsagumba",
+      "aka": "Rupsenzwam",
+      "origin": "Alpenweiden van Darchula en Dolpa, Nepal",
+      "profile": "Hele, intacte wilde exemplaren met een aardse paddenstoelen-umami, geverifieerd adenosinegehalte van meer dan 0,15% en gemeten cordycepinegehalten.",
+      "buyers": "Distributeurs van traditionele Chinese geneeskunde, luxueuze gezondheidshuizen, formuleerders van adaptogene tincturen.",
+      "packaging": "Vacuümverzegelde acryl presentatiedozen met verzegeling tegen manipulatie",
+      "tiers": [
+        "Proefpakket (100 g)",
+        "500 g",
+        "1 kg",
+        "5+ kg"
+      ],
+      "compliance": [
+        "Uitvoervergunningen CITES-bijlage II",
+        "Oogstvergunning van het Nepalese ministerie van Bossen",
+        "Soortidentificatie via DNA-barcoding (Eurofins)",
+        "Screening op zware metalen en straling"
+      ],
+      "sensory": [],
+      "apps": [],
+      "compounds": [
+        {
+          "name": "Adenosine"
+        }
+      ]
+    },
+    "seabuckthorn-oil": {
+      "name": "Duindoornbesolie",
+      "aka": "Koudgeperste olie uit het hooggebergte",
+      "origin": "Valleien van Boven-Mustang en Manang, Nepal",
+      "profile": "Rijk aan omega 7 (palmitoleïnezuur meer dan 30%), met omega 3, 6 en 9, natuurlijke carotenoïden en vitamine E.",
+      "buyers": "Formuleerders van nutricosmetica en luxehuidverzorging, softgelproducenten, producenten van functionele voeding en dranken.",
+      "packaging": "Met stikstof gespoelde aluminium containers of mandflessen van donker glas",
+      "tiers": [
+        "Proefpakket (250 ml)",
+        "5 L",
+        "25 L",
+        "100+ L"
+      ],
+      "compliance": [
+        "Vetzuurprofiel via GC-FID",
+        "Oxidatietest: peroxide- en anisidinegetal (Primoris)",
+        "EU-CPNP-cosmeticaregister en traceerbaarheid als voedingssupplement"
+      ],
+      "sensory": [],
+      "apps": [],
+      "compounds": [
+        {
+          "name": "Omega 7-palmitoleïnezuur",
+          "note": "aandeel in de totale vetzuren, bij benadering per volume"
+        }
+      ]
+    },
+    "cordyceps-militaris": {
+      "name": "Cordyceps Militaris-extract",
+      "aka": "Gestandaardiseerd dubbelextract van het vruchtlichaam",
+      "origin": "Gecontroleerde teelt op grote hoogte, Kathmandu-vallei, Nepal",
+      "profile": "Dubbelextract van het vruchtlichaam, gestandaardiseerd op meer dan 30% bèta-D-glucanen en meer dan 1,0% cordycepine, met adenosine.",
+      "buyers": "Merken van sportvoedingscapsules, formuleerders van functionele dranken, producenten van adaptogene koffiemelanges.",
+      "packaging": "Dubbel verpakte foliezak in kartonnen vat",
+      "tiers": [
+        "Proefpakket (250 g)",
+        "1–5 kg",
+        "5–25 kg",
+        "25+ kg"
+      ],
+      "compliance": [
+        "Kwantificering van cordycepine via HPLC",
+        "Zware metalen en PAK",
+        "Microbiologische pathogenentest",
+        "Conform de EU-regels inzake nieuwe voedingsmiddelen (Novel Food) voor vruchtlichamen van gekweekte stammen",
+        "FAVV-notificatie"
+      ],
+      "sensory": [],
+      "apps": [],
+      "compounds": [
+        {
+          "name": "Bèta-D-glucanen"
+        },
+        {
+          "name": "Cordycepine"
+        }
+      ]
+    }
+  }
+}

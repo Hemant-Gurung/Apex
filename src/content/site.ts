@@ -1,6 +1,9 @@
 // Site-wide information and page copy. The data lives in site.json: edit it at /en/admin
 // (npm run dev) or by hand. Sourcing, compliance-workflow and privacy text is draft copy.
-import data from './site.json'
+import { merge, overrides } from '../locale'
+import raw from './site.json'
+
+const data = merge(raw, overrides.site)
 
 type Division = { path: string; numeral: string; title: string; angle: string }
 

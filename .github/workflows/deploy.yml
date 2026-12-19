@@ -27,8 +27,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      # The site lives at /Apex/ on github.io. With a custom domain, drop the --base flag.
-      - run: npm run build -- --base=/Apex/
+      # Served from the root of www.apeximports.eu (custom domain set in the repo's Pages settings).
+      - run: npm run build
         env:
           VITE_RFQ_WEBHOOK: ${{ vars.VITE_RFQ_WEBHOOK }}
       # GitHub Pages serves 404.html for unknown paths; the app then routes /en/contact etc. itself.

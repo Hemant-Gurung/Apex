@@ -12,7 +12,6 @@
       2500
     ],
     "profile": "Vibrant grapefruit-citrus, woody floral notes and an intense tingling hydroxy-alpha-sanshool sensation.",
-    "buyers": "Craft gin distilleries (botanical basket), Michelin-starred kitchens, specialty chocolate and confectionery.",
     "packaging": "Vacuum-sealed foil bags in fibre drums",
     "incoterms": "DDP / DAP Antwerp",
     "unit": "kg",
@@ -48,6 +47,11 @@
       "Culinary"
     ],
     "images": [
+      "apx-timur-dark-slate-01.jpg",
+      "apx-timur-wooden-bowl-01.jpg",
+      "apx-timur-ceramic-dish-01.jpg",
+      "apx-timur-burlap-01.jpg",
+      "apx-timur-sandstone-01.jpg",
       "apx-timur-macro-01.jpg",
       "apx-timur-packaging-01.webp"
     ],
@@ -66,7 +70,6 @@
       1000
     ],
     "profile": "Complex sweet-pungent aroma with earthy chocolate notes and a high piperine content.",
-    "buyers": "Artisanal charcuterie cure formulators, spice blenders, craft amaro and vermouth distillers.",
     "packaging": "Multi-wall moisture-proof sacks",
     "incoterms": "DDP / DAP Brussels",
     "unit": "kg",
@@ -102,6 +105,7 @@
       "Distillation"
     ],
     "images": [
+      "apx-long-pepper-dark-slate-01.jpg",
       "apx-long-pepper-macro-01.jpg",
       "apx-long-pepper-bulk-01.webp"
     ]
@@ -119,7 +123,6 @@
       2700
     ],
     "profile": "Intense lemongrass-citral aroma with a subtle peppery undertone. Citral (geranial + neral) above 70% of the essential oil.",
-    "buyers": "Essential oil extractors, fragrance houses, craft beverage formulators, specialty spice importers.",
     "packaging": "Hermetically sealed aluminium drums with inner poly liner",
     "unit": "kg",
     "tiers": [
@@ -147,6 +150,7 @@
       "Blending"
     ],
     "images": [
+      "apx-siltimur-dark-slate-01.jpg",
       "apx-siltimur-berry-01.jpg",
       "apx-siltimur-drum-01.webp"
     ]
@@ -164,7 +168,6 @@
       2200
     ],
     "profile": "Deeply smoky and camphorous, rich in 1,8-cineole, hand-cured over pine wood flames.",
-    "buyers": "Dark spirit distillers (whiskey and rum infusion), savoury sauce manufacturers, gourmet culinary distributors.",
     "packaging": "Jute bags with inner food-grade poly bags",
     "unit": "kg",
     "tiers": [
@@ -191,6 +194,7 @@
       "Culinary"
     ],
     "images": [
+      "apx-black-cardamom-dark-slate-01.jpg",
       "apx-black-cardamom-pod-01.jpg",
       "apx-black-cardamom-bulk-01.webp"
     ]
@@ -208,7 +212,6 @@
       5000
     ],
     "profile": "Glossy pitch-black resin with a smoky mineral aroma, standardised to more than 50% fulvic acid and more than 84 ionic trace minerals.",
-    "buyers": "Premium supplement brand formulators, Ayurvedic wellness houses, nutraceutical developers.",
     "packaging": "Food-grade UV-blocking glass tubs or steel drums",
     "unit": "kg",
     "tiers": [
@@ -253,7 +256,6 @@
       3800
     ],
     "profile": "Deep reddish-amber nectar with a herbal floral throat sting. Grayanotoxin-I is quantified by HPLC on every batch.",
-    "buyers": "Apitherapy specialists, luxury wellness elixir formulators, boutique botanical spirits producers.",
     "packaging": "Sealed stainless steel drums with food-grade inner coating",
     "unit": "kg",
     "tiers": [
@@ -292,7 +294,6 @@
       5000
     ],
     "profile": "Whole intact wild specimens with an earthy mushroom umami, verified adenosine above 0.15% and measured cordycepin levels.",
-    "buyers": "Traditional Chinese Medicine distributors, luxury health houses, adaptogenic tincture formulators.",
     "packaging": "Vacuum-sealed acrylic tamper-evident display boxes",
     "unit": "kg",
     "tiers": [
@@ -338,7 +339,6 @@
       3600
     ],
     "profile": "Rich in omega-7 (palmitoleic acid above 30%), with omega-3, 6 and 9, natural carotenoids and vitamin E.",
-    "buyers": "Nutricosmetics and luxury skincare formulators, softgel manufacturers, functional food and beverage producers.",
     "packaging": "Nitrogen-flushed aluminium containers or dark glass carboys",
     "unit": "L",
     "tiers": [
@@ -383,7 +383,6 @@
       1400
     ],
     "profile": "Fruiting body dual-extract standardised to more than 30% beta-D-glucans and more than 1.0% cordycepin, with adenosine.",
-    "buyers": "Sports nutrition capsule brands, functional drink formulators, adaptogenic coffee blenders.",
     "packaging": "Double-bagged foil pouch inside fibre drum",
     "unit": "kg",
     "tiers": [

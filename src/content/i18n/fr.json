@@ -1,8 +1,5 @@
 {
   "site": {
-    "company": {
-      "legalForm": "Entreprise individuelle (eenmanszaak)"
-    },
     "divisions": {
       "1": {
         "numeral": "Division I",
@@ -52,7 +49,7 @@
       "featured": {
         "eyebrow": "En stock en Belgique",
         "title": "Poivre Timur de récolte sauvage",
-        "text": "Notre premier lot est à Bruges, prêt pour l'échantillonnage et les essais B2B : arôme vif de pamplemousse et d'agrumes, avec la finale picotante de sanshool que recherchent distillateurs et chefs. Demandez un kit d'échantillons et le certificat d'analyse du lot.",
+        "text": "Notre lot frais est à Bruges, prêt pour l'échantillonnage et les essais B2B : arôme vif de pamplemousse et d'agrumes, avec la finale picotante de sanshool que recherchent distillateurs et chefs. Demandez un kit d'échantillons et le certificat d'analyse du lot.",
         "cta": "Demander un échantillon de Timur",
         "secondary": "Voir la spécification"
       },
@@ -177,7 +174,6 @@
       "aka": "Poivre du Sichuan népalais",
       "origin": "Chaîne du Mahabharat et vallées du moyen Himalaya, Népal",
       "profile": "Notes vives de pamplemousse et d'agrumes, notes boisées et florales, et intense sensation de picotement due à l'hydroxy-alpha-sanshool.",
-      "buyers": "Distilleries de gin artisanal (panier de botaniques), cuisines étoilées Michelin, chocolaterie et confiserie de spécialité.",
       "packaging": "Sachets aluminium scellés sous vide, en fûts fibre",
       "tiers": [
         "Kit d'échantillons (500 g)",
@@ -211,7 +207,6 @@
       "aka": "Pipli",
       "origin": "Contreforts subhimalayens et lisière forestière du Teraï, Népal",
       "profile": "Arôme complexe, doux et piquant, aux notes terreuses de chocolat, avec une teneur élevée en pipérine.",
-      "buyers": "Formulateurs de salaisons pour charcuterie artisanale, assembleurs d'épices, distillateurs d'amaro et de vermouth artisanaux.",
       "packaging": "Sacs multiparois étanches à l'humidité",
       "tiers": [
         "Kit d'échantillons (500 g)",
@@ -245,7 +240,6 @@
       "aka": "Poivre de montagne de l'Himalaya",
       "origin": "Crête de l'Himalaya oriental, Népal",
       "profile": "Arôme intense de citronnelle et de citral, avec une subtile note de fond poivrée. Citral (géranial + néral) supérieur à 70 % de l'huile essentielle.",
-      "buyers": "Extracteurs d'huiles essentielles, maisons de parfum, formulateurs de boissons artisanales, importateurs d'épices de spécialité.",
       "packaging": "Fûts en aluminium hermétiquement scellés, avec doublure intérieure en polyéthylène",
       "tiers": [
         "Kit d'échantillons (250 g)",
@@ -273,7 +267,6 @@
       "aka": "Badi elaichi",
       "origin": "Exploitations de haute altitude de Taplejung et d'Ilam, Népal",
       "profile": "Profondément fumée et camphrée, riche en 1,8-cinéole, séchée à la main au-dessus de flammes de bois de pin.",
-      "buyers": "Distillateurs de spiritueux bruns (infusion de whisky et de rhum), fabricants de sauces salées, distributeurs de produits gastronomiques.",
       "packaging": "Sacs de jute avec sacs intérieurs en polyéthylène de qualité alimentaire",
       "tiers": [
         "Kit d'échantillons (500 g)",
@@ -300,7 +293,6 @@
       "aka": "Bitume minéral de l'Himalaya, résine purifiée",
       "origin": "Haut Himalaya, régions du Dolpa et du Mustang, Népal",
       "profile": "Résine brillante d'un noir de poix, à l'arôme minéral fumé, standardisée à plus de 50 % d'acide fulvique et à plus de 84 oligo-éléments ioniques.",
-      "buyers": "Formulateurs de marques de compléments alimentaires haut de gamme, maisons de bien-être ayurvédique, développeurs de nutraceutiques.",
       "packaging": "Pots en verre anti-UV de qualité alimentaire ou fûts en acier",
       "tiers": [
         "Kit d'échantillons (250 g)",
@@ -326,7 +318,6 @@
       "aka": "Miel sauvage de falaise",
       "origin": "Falaises de l'Annapurna et du Manaslu, Népal",
       "profile": "Nectar d'un ambre rougeâtre profond, aux notes herbacées et florales, avec un picotement en gorge. La grayanotoxine I est quantifiée par HPLC sur chaque lot.",
-      "buyers": "Spécialistes de l'apithérapie, formulateurs d'élixirs bien-être de luxe, producteurs de spiritueux botaniques de niche.",
       "packaging": "Fûts en acier inoxydable scellés, avec revêtement intérieur de qualité alimentaire",
       "tiers": [
         "Kit d'échantillons (500 g)",
@@ -348,7 +339,6 @@
       "aka": "Champignon-chenille",
       "origin": "Alpages du Darchula et du Dolpa, Népal",
       "profile": "Spécimens sauvages entiers et intacts, à l'umami terreux de champignon, avec une teneur en adénosine vérifiée supérieure à 0,15 % et des taux de cordycépine mesurés.",
-      "buyers": "Distributeurs de médecine traditionnelle chinoise, maisons de santé de luxe, formulateurs de teintures adaptogènes.",
       "packaging": "Coffrets de présentation en acrylique, scellés sous vide et à témoin d'effraction",
       "tiers": [
         "Kit d'échantillons (100 g)",
@@ -375,7 +365,6 @@
       "aka": "Huile de haute altitude pressée à froid",
       "origin": "Vallées du Haut-Mustang et de Manang, Népal",
       "profile": "Riche en oméga-7 (acide palmitoléique supérieur à 30 %), avec des oméga-3, 6 et 9, des caroténoïdes naturels et de la vitamine E.",
-      "buyers": "Formulateurs de nutricosmétiques et de soins de la peau de luxe, fabricants de capsules molles, producteurs d'aliments et de boissons fonctionnels.",
       "packaging": "Conteneurs en aluminium inertés à l'azote ou bonbonnes en verre teinté",
       "tiers": [
         "Kit d'échantillons (250 ml)",
@@ -402,7 +391,6 @@
       "aka": "Double extrait standardisé de sporophore",
       "origin": "Culture contrôlée en haute altitude, vallée de Katmandou, Népal",
       "profile": "Double extrait de sporophore standardisé à plus de 30 % de bêta-D-glucanes et à plus de 1,0 % de cordycépine, avec de l'adénosine.",
-      "buyers": "Marques de gélules de nutrition sportive, formulateurs de boissons fonctionnelles, assembleurs de cafés adaptogènes.",
       "packaging": "Sachet aluminium à double ensachage, en fût fibre",
       "tiers": [
         "Kit d'échantillons (250 g)",

@@ -14,7 +14,6 @@ export type Sku = {
   origin: string
   alt: [number, number] // metres
   profile: string
-  buyers: string
   packaging: string
   incoterms?: string
   unit: Unit

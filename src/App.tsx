@@ -101,8 +101,6 @@ export default function App() {
                 <p>
                   {company.name}
                   <br />
-                  {company.legalForm}, {company.owner}
-                  <br />
                   {company.address}
                   <br />
                   BTW/VAT: {company.vat}
@@ -228,11 +226,7 @@ export default function App() {
           <div>
             <strong>{company.name}</strong>
             <p>
-              {company.legalForm}, {company.owner}
-              <br />
               {company.address}
-              <br />
-              {t('KBO/BCE enterprise number')}: {company.kbo}
               <br />
               BTW/VAT: {company.vat}
             </p>

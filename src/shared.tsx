@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useRef, type AnchorHTMLAttributes, type ReactNode } from 'react'
+import { createContext, useContext, useEffect, useRef, useState, type AnchorHTMLAttributes, type ReactNode } from 'react'
 import type { Sku } from './content/products'
 import { company, type Country } from './content/site'
 
@@ -68,9 +68,17 @@ export function Banner(p: {
   eyebrow?: string
   crumbs?: { label: string; to?: string }[]
   image?: string
+  images?: string[] // more than one: the background fades to the next photo every 3 seconds
   tall?: boolean
   children?: ReactNode
 }) {
+  const images = p.images?.length ? p.images : [p.image ?? 'apx-hero-himalayan-peaks-01.jpg']
+  const [shown, setShown] = useState(0)
+  useEffect(() => {
+    if (images.length < 2 || matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const timer = setInterval(() => setShown((i) => (i + 1) % images.length), 3000)
+    return () => clearInterval(timer)
+  }, [images.length])
   return (
     <header className={p.tall ? 'banner tall' : 'banner'}>
       <svg viewBox="0 0 1600 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
@@ -79,12 +87,16 @@ export function Banner(p: {
         <polygon fill="#20262f" points="0,600 0,430 150,380 300,440 420,340 560,420 700,310 820,410 960,330 1100,430 1250,350 1400,440 1600,380 1600,600" />
         <polygon fill="#161b22" points="0,600 0,520 200,470 380,530 560,460 760,520 940,470 1140,530 1340,480 1600,530 1600,600" />
       </svg>
-      <img
-        src={`${BASE}/images/${p.image ?? 'apx-hero-himalayan-peaks-01.jpg'}`}
-        alt=""
-        fetchPriority="high"
-        onError={(e) => (e.currentTarget.hidden = true)}
-      />
+      {images.map((name, i) => (
+        <img
+          key={name}
+          className={i === shown ? 'on' : ''}
+          src={`${BASE}/images/${name}`}
+          alt=""
+          fetchPriority={i ? 'low' : 'high'}
+          onError={(e) => (e.currentTarget.hidden = true)}
+        />
+      ))}
       <div className="wrap banner-inner">
         <div>
           {p.eyebrow && <p className="eyebrow">{p.eyebrow}</p>}

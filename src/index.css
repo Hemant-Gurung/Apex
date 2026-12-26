@@ -415,6 +415,14 @@ textarea {
   height: 100%;
   object-fit: cover;
 }
+/* Photos are stacked; only the current one is visible, and a change cross-fades. */
+.banner > img {
+  opacity: 0;
+  transition: opacity 1s;
+}
+.banner > img.on {
+  opacity: 1;
+}
 .banner::after {
   /* spec: dark overlay for text contrast over the banner photo */
   content: '';
@@ -731,8 +739,13 @@ section > .two-col {
 }
 .gallery {
   display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 1rem;
   align-content: start;
+}
+/* Main photo full width, the extra photos in pairs below it. */
+.gallery > :first-child {
+  grid-column: 1 / -1;
 }
 @media (max-width: 800px) {
   .product {

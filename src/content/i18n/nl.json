@@ -1,8 +1,5 @@
 {
   "site": {
-    "company": {
-      "legalForm": "Eenmanszaak"
-    },
     "divisions": {
       "1": {
         "numeral": "Divisie I",
@@ -52,7 +49,7 @@
       "featured": {
         "eyebrow": "Op voorraad in België",
         "title": "Wildgeplukte Timurpeper",
-        "text": "Ons eerste lot ligt in Brugge en is beschikbaar voor B2B-stalen en proefevaluatie: een levendig aroma van pompelmoes en citrus met de tintelende sanshool-afdronk die distillateurs en chefs zoeken. Vraag een proefpakket en het analysecertificaat van de batch aan.",
+        "text": "Ons verse lot ligt in Brugge en is beschikbaar voor B2B-stalen en proefevaluatie: een levendig aroma van pompelmoes en citrus met de tintelende sanshool-afdronk die distillateurs en chefs zoeken. Vraag een proefpakket en het analysecertificaat van de batch aan.",
         "cta": "Een Timur-staal aanvragen",
         "secondary": "Specificatie bekijken"
       },
@@ -177,7 +174,6 @@
       "aka": "Nepalese sichuanpeper",
       "origin": "Mahabharat-gebergte en valleien van de midden-Himalaya, Nepal",
       "profile": "Levendige pompelmoes en citrus, houtig-florale tonen en een intens tintelend hydroxy-alpha-sanshool-effect.",
-      "buyers": "Ambachtelijke gindistilleerderijen (botanical basket), keukens met Michelinster, speciaalchocolade en confiserie.",
       "packaging": "Vacuümverzegelde foliezakken in kartonnen vaten",
       "tiers": [
         "Proefpakket (500 g)",
@@ -211,7 +207,6 @@
       "aka": "Pipli",
       "origin": "Uitlopers van de Himalaya en overgangszone naar het Terai-woud, Nepal",
       "profile": "Complex zoet-scherp aroma met aardse chocoladetonen en een hoog piperinegehalte.",
-      "buyers": "Formuleerders van pekelmengsels voor ambachtelijke charcuterie, specerijenmengers, ambachtelijke amaro- en vermoutdistillateurs.",
       "packaging": "Meerlaagse vochtdichte zakken",
       "tiers": [
         "Proefpakket (500 g)",
@@ -245,7 +240,6 @@
       "aka": "Himalaya-bergpeper",
       "origin": "Oostelijke Himalayakam, Nepal",
       "profile": "Intens aroma van citroengras en citral met een subtiele peperige ondertoon. Citral (geranial + neral) meer dan 70% van de etherische olie.",
-      "buyers": "Extracteurs van etherische olie, parfumhuizen, formuleerders van ambachtelijke dranken, importeurs van speciaalspecerijen.",
       "packaging": "Hermetisch afgesloten aluminium vaten met polyethyleen binnenzak",
       "tiers": [
         "Proefpakket (250 g)",
@@ -273,7 +267,6 @@
       "aka": "Badi elaichi",
       "origin": "Hooggelegen boerderijen in Taplejung en Ilam, Nepal",
       "profile": "Diep rokerig en kamferachtig, rijk aan 1,8-cineol, met de hand gedroogd boven vuur van dennenhout.",
-      "buyers": "Distillateurs van donkere sterkedrank (infusie van whisky en rum), producenten van hartige sauzen, distributeurs van gastronomische producten.",
       "packaging": "Jutezakken met binnenzakken van voedselveilig polyethyleen",
       "tiers": [
         "Proefpakket (500 g)",
@@ -300,7 +293,6 @@
       "aka": "Himalaya-mineraalpek, gezuiverde hars",
       "origin": "Hoge Himalaya, regio's Dolpa en Mustang, Nepal",
       "profile": "Glanzende pekzwarte hars met een rokerig mineraal aroma, gestandaardiseerd op meer dan 50% fulvinezuur en meer dan 84 ionische sporenmineralen.",
-      "buyers": "Formuleerders van premium supplementenmerken, ayurvedische wellnesshuizen, ontwikkelaars van nutraceuticals.",
       "packaging": "Voedselveilige uv-werende glazen potten of stalen vaten",
       "tiers": [
         "Proefpakket (250 g)",
@@ -326,7 +318,6 @@
       "aka": "Wilde klifhoning",
       "origin": "Rotswanden van Annapurna en Manaslu, Nepal",
       "profile": "Diep roodachtig-amberkleurige nectar met een kruidig-florale prikkeling in de keel. Grayanotoxine-I wordt op elke batch gekwantificeerd via HPLC.",
-      "buyers": "Apitherapiespecialisten, formuleerders van luxueuze wellnesselixirs, producenten van exclusieve botanische sterkedrank.",
       "packaging": "Verzegelde roestvrijstalen vaten met voedselveilige binnencoating",
       "tiers": [
         "Proefpakket (500 g)",
@@ -348,7 +339,6 @@
       "aka": "Rupsenzwam",
       "origin": "Alpenweiden van Darchula en Dolpa, Nepal",
       "profile": "Hele, intacte wilde exemplaren met een aardse paddenstoelen-umami, geverifieerd adenosinegehalte van meer dan 0,15% en gemeten cordycepinegehalten.",
-      "buyers": "Distributeurs van traditionele Chinese geneeskunde, luxueuze gezondheidshuizen, formuleerders van adaptogene tincturen.",
       "packaging": "Vacuümverzegelde acryl presentatiedozen met verzegeling tegen manipulatie",
       "tiers": [
         "Proefpakket (100 g)",
@@ -375,7 +365,6 @@
       "aka": "Koudgeperste olie uit het hooggebergte",
       "origin": "Valleien van Boven-Mustang en Manang, Nepal",
       "profile": "Rijk aan omega 7 (palmitoleïnezuur meer dan 30%), met omega 3, 6 en 9, natuurlijke carotenoïden en vitamine E.",
-      "buyers": "Formuleerders van nutricosmetica en luxehuidverzorging, softgelproducenten, producenten van functionele voeding en dranken.",
       "packaging": "Met stikstof gespoelde aluminium containers of mandflessen van donker glas",
       "tiers": [
         "Proefpakket (250 ml)",
@@ -402,7 +391,6 @@
       "aka": "Gestandaardiseerd dubbelextract van het vruchtlichaam",
       "origin": "Gecontroleerde teelt op grote hoogte, Kathmandu-vallei, Nepal",
       "profile": "Dubbelextract van het vruchtlichaam, gestandaardiseerd op meer dan 30% bèta-D-glucanen en meer dan 1,0% cordycepine, met adenosine.",
-      "buyers": "Merken van sportvoedingscapsules, formuleerders van functionele dranken, producenten van adaptogene koffiemelanges.",
       "packaging": "Dubbel verpakte foliezak in kartonnen vat",
       "tiers": [
         "Proefpakket (250 g)",

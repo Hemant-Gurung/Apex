@@ -44,7 +44,7 @@ export function Home() {
   return (
     <>
       <title>{`Apex Imports: ${t('Nepalese botanicals and spices for European B2B buyers')}`}</title>
-      <Banner title={home.title} eyebrow={home.eyebrow} tall>
+      <Banner title={home.title} eyebrow={home.eyebrow} images={home.banners} tall>
         <p>{home.intro}</p>
         <div className="actions">
           <button className="btn" onClick={openRfq}>
@@ -259,7 +259,6 @@ export function Product({ sku }: { sku: Sku }) {
   const facts = [
     [t('Origin'), `${sku.origin} (${fmtAlt(sku.alt)})`],
     [t('Profile'), sku.profile],
-    [t('Typical buyers'), sku.buyers],
     [t('Packaging'), sku.packaging],
     ...(sku.incoterms ? [['Incoterms', sku.incoterms]] : []),
   ]
@@ -292,7 +291,7 @@ export function Product({ sku }: { sku: Sku }) {
         <div className="gallery">
           <Photo name={sku.images[0]} alt={`${sku.name}: ${t('macro detail')}`} ratio="4 / 5" />
           {sku.images.slice(1).map((n) => (
-            <Photo key={n} name={n} alt={`${sku.name}: ${t('bulk packaging')}`} ratio="3 / 2" />
+            <Photo key={n} name={n} alt={sku.name} ratio="3 / 2" />
           ))}
         </div>
         <div>

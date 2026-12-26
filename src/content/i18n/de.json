@@ -1,8 +1,5 @@
 {
   "site": {
-    "company": {
-      "legalForm": "Einzelunternehmen (eenmanszaak)"
-    },
     "divisions": {
       "1": {
         "numeral": "Sparte I",
@@ -52,7 +49,7 @@
       "featured": {
         "eyebrow": "In Belgien auf Lager",
         "title": "Timur-Pfeffer aus Wildsammlung",
-        "text": "Unsere erste Partie befindet sich in Brügge und steht für B2B-Muster und Testbewertungen bereit: lebhaftes Grapefruit-Zitrus-Aroma mit dem prickelnden Sanshool-Abgang, den Destillateure und Köche suchen. Fordern Sie ein Musterset und das Analysenzertifikat der Charge an.",
+        "text": "Unsere frische Partie befindet sich in Brügge und steht für B2B-Muster und Testbewertungen bereit: lebhaftes Grapefruit-Zitrus-Aroma mit dem prickelnden Sanshool-Abgang, den Destillateure und Köche suchen. Fordern Sie ein Musterset und das Analysenzertifikat der Charge an.",
         "cta": "Timur-Muster anfordern",
         "secondary": "Spezifikation ansehen"
       },
@@ -177,7 +174,6 @@
       "aka": "Nepalesischer Szechuanpfeffer",
       "origin": "Mahabharat-Kette und Täler des mittleren Himalaya, Nepal",
       "profile": "Lebhafte Grapefruit-Zitrus-Note, holzig-blumige Nuancen und ein intensives, prickelndes Hydroxy-alpha-Sanshool-Gefühl.",
-      "buyers": "Craft-Gin-Destillerien (Botanical-Korb), Sterneküchen, Hersteller von Spezialschokolade und Süßwaren.",
       "packaging": "Vakuumversiegelte Folienbeutel in Fasertrommeln",
       "tiers": [
         "Musterset (500 g)",
@@ -211,7 +207,6 @@
       "aka": "Pipli",
       "origin": "Vorberge des Himalaya und Übergangszone zu den Terai-Wäldern, Nepal",
       "profile": "Komplexes süß-scharfes Aroma mit erdigen Schokoladennoten und hohem Piperingehalt.",
-      "buyers": "Entwickler von Pökelmischungen für handwerkliche Wurstwaren, Gewürzmischer, Craft-Destillateure von Amaro und Wermut.",
       "packaging": "Mehrlagige feuchtigkeitsdichte Säcke",
       "tiers": [
         "Musterset (500 g)",
@@ -245,7 +240,6 @@
       "aka": "Himalaya-Bergpfeffer",
       "origin": "Östlicher Himalaya-Kamm, Nepal",
       "profile": "Intensives Zitronengras-Citral-Aroma mit dezenter pfeffriger Unternote. Citral (Geranial + Neral) über 70 % des ätherischen Öls.",
-      "buyers": "Hersteller ätherischer Öle, Dufthäuser, Entwickler von Craft-Getränken, Importeure von Spezialgewürzen.",
       "packaging": "Hermetisch verschlossene Aluminiumfässer mit Polyethylen-Innenbeutel",
       "tiers": [
         "Musterset (250 g)",
@@ -273,7 +267,6 @@
       "aka": "Badi elaichi",
       "origin": "Hochlandfarmen in Taplejung und Ilam, Nepal",
       "profile": "Tief rauchig und kampferartig, reich an 1,8-Cineol, von Hand über Kiefernholzfeuer getrocknet.",
-      "buyers": "Destillateure dunkler Spirituosen (Whiskey- und Rum-Infusionen), Hersteller herzhafter Saucen, Distributoren für Gourmet-Küchenbedarf.",
       "packaging": "Jutesäcke mit lebensmittelechten Polyethylen-Innenbeuteln",
       "tiers": [
         "Musterset (500 g)",
@@ -300,7 +293,6 @@
       "aka": "Himalaya-Mineralpech, gereinigtes Harz",
       "origin": "Hochhimalaya, Regionen Dolpa und Mustang, Nepal",
       "profile": "Glänzendes, pechschwarzes Harz mit rauchig-mineralischem Aroma, standardisiert auf mehr als 50 % Fulvosäure und mehr als 84 ionische Spurenmineralien.",
-      "buyers": "Entwickler von Premium-Nahrungsergänzungsmarken, ayurvedische Wellness-Häuser, Nutrazeutika-Entwickler.",
       "packaging": "Lebensmittelechte, UV-undurchlässige Glasbehälter oder Stahlfässer",
       "tiers": [
         "Musterset (250 g)",
@@ -326,7 +318,6 @@
       "aka": "Wilder Klippenhonig",
       "origin": "Felswände von Annapurna und Manaslu, Nepal",
       "profile": "Tief rötlich-bernsteinfarbener Nektar mit kräuterig-blumigem Kratzen im Hals. Grayanotoxin-I wird bei jeder Charge mittels HPLC quantifiziert.",
-      "buyers": "Apitherapie-Spezialisten, Entwickler von Luxus-Wellness-Elixieren, Hersteller von Boutique-Spirituosen mit Botanicals.",
       "packaging": "Versiegelte Edelstahlfässer mit lebensmittelechter Innenbeschichtung",
       "tiers": [
         "Musterset (500 g)",
@@ -348,7 +339,6 @@
       "aka": "Raupenpilz",
       "origin": "Alpine Weiden von Darchula und Dolpa, Nepal",
       "profile": "Ganze, unversehrte Wildexemplare mit erdigem Pilz-Umami, nachgewiesenem Adenosingehalt über 0,15 % und gemessenen Cordycepinwerten.",
-      "buyers": "Distributoren für Traditionelle Chinesische Medizin, Luxus-Gesundheitshäuser, Entwickler adaptogener Tinkturen.",
       "packaging": "Vakuumversiegelte Acryl-Präsentationsboxen mit Originalitätsverschluss",
       "tiers": [
         "Musterset (100 g)",
@@ -375,7 +365,6 @@
       "aka": "Kaltgepresstes Öl aus Hochlagen",
       "origin": "Täler von Upper Mustang und Manang, Nepal",
       "profile": "Reich an Omega-7 (Palmitoleinsäure über 30 %), mit Omega-3, -6 und -9, natürlichen Carotinoiden und Vitamin E.",
-      "buyers": "Entwickler von Nutrikosmetik und Luxus-Hautpflege, Weichkapselhersteller, Hersteller funktioneller Lebensmittel und Getränke.",
       "packaging": "Stickstoffgespülte Aluminiumbehälter oder Glasballons aus Dunkelglas",
       "tiers": [
         "Musterset (250 ml)",
@@ -402,7 +391,6 @@
       "aka": "Standardisierter Dual-Extrakt aus Fruchtkörpern",
       "origin": "Kontrollierter Anbau in Hochlage, Kathmandu-Tal, Nepal",
       "profile": "Dual-Extrakt aus Fruchtkörpern, standardisiert auf mehr als 30 % Beta-D-Glucane und mehr als 1,0 % Cordycepin, mit Adenosin.",
-      "buyers": "Kapselmarken für Sporternährung, Entwickler funktioneller Getränke, Hersteller adaptogener Kaffeemischungen.",
       "packaging": "Doppelt verpackter Folienbeutel in Fasertrommel",
       "tiers": [
         "Musterset (250 g)",

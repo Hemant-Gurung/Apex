@@ -1,9 +1,6 @@
 {
   "company": {
     "name": "Apex Imports",
-    "legalForm": "Eenmanszaak (sole proprietorship)",
-    "owner": "Aanand Patel",
-    "kbo": "1045.064.241",
     "vat": "BE1045.064.241",
     "address": "Maria van Bourgondiëlaan 17/1, 8000 Brugge (Bruges), Belgium",
     "whatsapp": "+32 499 479 959",
@@ -64,13 +61,19 @@
     "Destination-country lab report"
   ],
   "home": {
+    "banners": [
+      "apx-hero-himalayan-peaks-01.jpg",
+      "apx-timur-sandstone-01.jpg",
+      "apx-timur-dark-slate-01.jpg",
+      "apx-black-cardamom-dark-slate-01.jpg"
+    ],
     "eyebrow": "B2B wholesale · Bruges, Belgium",
     "title": "High-altitude Nepalese botanicals and spices for European B2B buyers",
     "intro": "Apex Imports supplies craft distilleries, culinary businesses and wellness formulators across Europe, sourcing directly in Nepal. Every batch is tested by an accredited European laboratory (Primoris / Eurofins) and ships with its own certificate of analysis.",
     "featured": {
       "eyebrow": "In stock in Belgium",
       "title": "Wild-Harvested Timur Pepper",
-      "text": "Our first lot is in Bruges and ready for B2B sample and trial evaluation: vibrant grapefruit-citrus aroma with the tingling sanshool finish distillers and chefs look for. Request a sample kit and the batch certificate of analysis.",
+      "text": "Our fresh lot is in Bruges and ready for B2B sample and trial evaluation: vibrant grapefruit-citrus aroma with the tingling sanshool finish distillers and chefs look for. Request a sample kit and the batch certificate of analysis.",
       "cta": "Request a Timur sample",
       "secondary": "View specification"
     },
